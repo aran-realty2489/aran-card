@@ -9,188 +9,29 @@
 <meta property="og:description" content="오늘의 광양 신고가와 부동산 뉴스가 매일 새로 담기는 명함">
 <meta property="og:image" content="https://aran-realty2489.github.io/aran-card/og.png">
 <style>
-@font-face{font-family:'NanumSquareRound';font-weight:400;font-display:swap;src:url(fonts/NanumSquareRound-Regular.woff2) format('woff2')}
-@font-face{font-family:'NanumSquareRound';font-weight:700;font-display:swap;src:url(fonts/NanumSquareRound-Bold.woff2) format('woff2')}
-@font-face{font-family:'NanumSquareRound';font-weight:800;font-display:swap;src:url(fonts/NanumSquareRound-ExtraBold.woff2) format('woff2')}
-:root{
-  --ink:#10173a;
-  --ink-2:#2a3470;
-  --paper:#f3f4fa;
-  --card:#fbfbff;
-  --line:#c9cdea;
-  --muted:#5b648f;
-  --up:#e5384f;
-  --night:#0d1230;
-  --night-2:#171e46;
-  --kakao:#fee500;
-  --safe-t:env(safe-area-inset-top,0px);
-  --safe-b:env(safe-area-inset-bottom,0px);
-}
+@font-face{font-family:'NanumSquareRound';font-weight:400;font-display:swap;src:url('fonts/NanumSquareRound-Regular.woff2') format('woff2')}
+@font-face{font-family:'NanumSquareRound';font-weight:700;font-display:swap;src:url('fonts/NanumSquareRound-Bold.woff2') format('woff2')}
+@font-face{font-family:'NanumSquareRound';font-weight:800;font-display:swap;src:url('fonts/NanumSquareRound-ExtraBold.woff2') format('woff2')}
+:root{--ink:#10173a;--ink-2:#2a3470;--paper:#f3f4fa;--card:#fbfbff;--line:#c9cdea;--muted:#5b648f;--up:#e5384f;--night:#0d1230;--night-2:#171e46;--kakao:#fee500;--safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--paper)}
-body{
-  font-family:'NanumSquareRound','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  color:var(--ink);
-  background:var(--paper);
-  padding:calc(14px + var(--safe-t)) 16px calc(28px + var(--safe-b));
-  max-width:460px;margin:0 auto;
-  line-height:1.45;
-}
-a{color:inherit;text-decoration:none}
-button{font-family:inherit;font-size:inherit;color:inherit;border:0;background:none;cursor:pointer}
-:focus-visible{outline:3px solid var(--ink-2);outline-offset:2px}
-
-/* LIVE strip */
-.live{
-  background:var(--night);color:#fff;border-radius:18px;
-  padding:14px 18px 15px;margin-bottom:14px;min-height:92px;
-}
-.live-top{display:flex;align-items:center;gap:10px;font-size:13px;color:#aab2e0}
-.live-badge{
-  display:inline-flex;align-items:center;gap:6px;
-  background:#2a2f58;color:#fff;border-radius:99px;padding:3px 10px;font-weight:700;font-size:12px;
-}
-.live-badge i{width:7px;height:7px;border-radius:50%;background:var(--up);animation:blink 1.8s infinite}
-@keyframes blink{50%{opacity:.25}}
-.live-main{display:flex;align-items:baseline;gap:8px;margin-top:8px}
-.live-main b{font-size:34px;font-weight:800;letter-spacing:-.02em}
-.live-main b::before{content:"▲ ";color:var(--up);font-size:24px}
-.live-main span{font-size:13px;color:#aab2e0}
-.live-tick{margin-top:6px;font-size:14px;height:22px;overflow:hidden;position:relative}
-.live-tick div{position:absolute;inset:0;opacity:0;transform:translateY(8px);transition:.45s}
-.live-tick div.on{opacity:1;transform:none}
-.live-tick em{font-style:normal;color:#ff6b7f;font-weight:700;margin-right:6px}
-.live-tick strong{color:#ff6b7f}
-
-/* flip card */
-.stage{perspective:1400px;margin-bottom:14px}
-.flip{position:relative;transform-style:preserve-3d;will-change:transform}
-.stage{transform-origin:50% 50%}
-.flip.back{transform:rotateY(180deg)}
-.face{
-  backface-visibility:hidden;-webkit-backface-visibility:hidden;
-  border-radius:26px;padding:18px;
-}
-.front{
-  background:var(--card);
-  box-shadow:0 1px 0 #fff inset,0 10px 30px rgba(30,40,110,.12);
-}
-.front-in{
-  cursor:pointer;
-  border:1.5px solid var(--line);border-radius:18px;
-  padding:34px 18px 26px;text-align:center;position:relative;
-}
-.chip{
-  position:absolute;top:14px;right:14px;
-  border:1.5px solid #f3b6bf;color:var(--up);background:#fff;
-  border-radius:99px;padding:4px 11px;font-size:12px;font-weight:700;
-}
-.photo{
-  width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:center top;
-  border:3px solid #fff;box-shadow:0 0 0 2px var(--ink-2);margin:6px auto 0;display:block;background:#e4e7f6;
-}
-.logo{height:40px;width:auto;margin:16px auto 0;display:block;border-radius:8px}
-h1{
-  
-  font-size:27px;font-weight:800;letter-spacing:-.01em;margin-top:14px;
-}
-.rule{display:flex;align-items:center;gap:10px;color:var(--ink-2);margin:12px 4px 14px;font-size:12px}
-.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--line)}
-.role{color:var(--ink-2);font-size:15px;letter-spacing:.12em}
-.name{
-  
-  font-size:28px;font-weight:800;letter-spacing:.3em;margin:6px 0 20px;padding-left:.3em;
-}
-.tel{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;justify-content:center;align-items:baseline;text-align:left;width:fit-content;margin:0 auto}
-.tel dt{font-size:12px;font-weight:700;color:var(--ink-2)}
-.tel dd{font-size:22px;font-weight:800;letter-spacing:0}
-.addr{margin-top:16px;font-size:14px;color:var(--ink-2);word-break:keep-all}
-.flipbtn{
-  margin:22px auto 0;display:inline-flex;align-items:center;gap:8px;
-  background:var(--night);color:#fff;border-radius:99px;padding:13px 26px;font-weight:700;font-size:15px;
-}
-.flipbtn.light{background:#fff;color:var(--night);margin-top:18px}
-
-.back-face{
-  position:absolute;inset:0;transform:rotateY(180deg);
-  background:var(--night);color:#fff;overflow:hidden;
-  box-shadow:0 10px 30px rgba(10,15,50,.35);
-  display:flex;flex-direction:column;
-}
-.back-face h2{font-size:21px;font-weight:800;display:flex;justify-content:space-between;align-items:baseline}
-.back-face h2 small{font-size:12px;font-weight:500;color:#9aa3d6}
-.sec{font-size:12px;font-weight:700;color:#8fa0ff;margin:16px 0 8px;padding-bottom:7px;border-bottom:1px solid #2a3166}
-.deal{
-  background:var(--night-2);border:1px solid #2a3166;border-radius:14px;padding:11px 14px;margin-bottom:8px;
-  display:grid;grid-template-columns:1fr auto;gap:2px 10px;
-}
-.deal .n{font-weight:800;font-size:16px}
-.deal .p{font-weight:800;font-size:19px;text-align:right}
-.deal .m{font-size:12px;color:#9aa3d6}
-.deal .u{font-size:13px;font-weight:700;color:#ff6b7f;text-align:right}
-.news{display:block;padding:9px 0;border-bottom:1px solid #222a58}
-.news:last-of-type{border-bottom:0}
-.news b{display:block;font-weight:600;font-size:14px;line-height:1.4;word-break:keep-all}
-.news span{font-size:11.5px;color:#8089bd}
-.empty{color:#8089bd;font-size:13px;padding:6px 0}
-.back-links{display:flex;gap:8px;margin-top:12px}
-.back-links a{
-  flex:1;text-align:center;border:1px solid #3a4390;border-radius:99px;padding:10px 0;font-size:13px;font-weight:700;color:#aeb9ff;
-}
-.back-foot{margin-top:auto;text-align:center}
-
-/* actions */
-.cta{
-  display:flex;align-items:center;justify-content:center;gap:10px;
-  width:100%;background:var(--night);color:#fff;border-radius:16px;padding:18px;font-size:19px;font-weight:800;margin-bottom:10px;
-}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
-.btn{
-  display:flex;align-items:center;justify-content:center;gap:8px;
-  background:#fff;border:1px solid #dde0f2;border-radius:16px;padding:16px 8px;font-weight:700;font-size:16px;
-}
-.btn.kakao{background:var(--kakao);border-color:var(--kakao)}
-.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
-.mini{
-  display:flex;flex-direction:column;align-items:center;gap:8px;
-  background:#fff;border:1px solid #dde0f2;border-radius:16px;padding:16px 4px;font-weight:700;font-size:14px;
-}
-svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-
-/* link rows */
-.link{
-  display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #dde0f2;border-radius:18px;
-  padding:16px;margin-bottom:10px;
-}
-.link .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}
-.link .ic.a{background:#e6e8f8;color:var(--ink-2)}
-.link .ic.b{background:var(--night);color:#fff}
-.link b{display:block;font-size:17px;font-weight:800}
-.link span{font-size:13px;color:var(--muted)}
-.link .go{margin-left:auto;color:#9aa1c8;font-size:22px}
-
-footer{margin-top:20px;text-align:center;font-size:12px;color:var(--muted);line-height:1.7;word-break:keep-all}
-.demo-note{background:#fff3cd;color:#6b5200;font-size:12px;text-align:center;padding:6px;border-radius:10px;margin-bottom:10px}
-.toast{
-  position:fixed;left:50%;bottom:calc(24px + var(--safe-b));transform:translate(-50%,20px);
-  background:var(--night);color:#fff;border-radius:99px;padding:11px 18px;font-size:14px;opacity:0;transition:.3s;pointer-events:none;
-}
-.toast.on{opacity:1;transform:translate(-50%,0)}
-@media (prefers-reduced-motion:reduce){.live-badge i{animation:none}.live-tick div{transition:none}}
+body{font-family:'NanumSquareRound','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--ink);background:var(--paper);padding:calc(14px + var(--safe-t)) 16px calc(28px + var(--safe-b));max-width:460px;margin:0 auto;line-height:1.45}
+a{color:inherit;text-decoration:none}button{font-family:inherit;font-size:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus-visible{outline:3px solid var(--ink-2);outline-offset:2px}
+.live{background:var(--night);color:#fff;border-radius:18px;padding:14px 18px 15px;margin-bottom:14px;min-height:92px}.live-top{display:flex;align-items:center;gap:10px;font-size:13px;color:#aab2e0}.live-badge{display:inline-flex;align-items:center;gap:6px;background:#2a2f58;color:#fff;border-radius:99px;padding:3px 10px;font-weight:700;font-size:12px}.live-badge i{width:7px;height:7px;border-radius:50%;background:var(--up);animation:blink 1.8s infinite}@keyframes blink{50%{opacity:.25}}.live-main{display:flex;align-items:baseline;gap:8px;margin-top:8px}.live-main b{font-size:34px;font-weight:800;letter-spacing:-.02em}.live-main b::before{content:"▲ ";color:var(--up);font-size:24px}.live-main span{font-size:13px;color:#aab2e0}.live-tick{margin-top:6px;font-size:14px;height:22px;overflow:hidden;position:relative}.live-tick div{position:absolute;inset:0;opacity:0;transform:translateY(8px);transition:.45s}.live-tick div.on{opacity:1;transform:none}.live-tick em{font-style:normal;color:#ff6b7f;font-weight:700;margin-right:6px}.live-tick strong{color:#ff6b7f}
+.stage{perspective:1600px;margin-bottom:14px;transform-origin:50% 50%}.flip{position:relative;transform-style:preserve-3d;will-change:transform;transition:transform .9s cubic-bezier(.45,.05,.25,1)}.flip.back{transform:rotateY(180deg)}.face{backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:26px;padding:18px}.front{background:var(--card);box-shadow:0 1px 0 #fff inset,0 10px 30px rgba(30,40,110,.12)}.front-in{cursor:pointer;border:1.5px solid var(--line);border-radius:18px;padding:34px 18px 26px;text-align:center;position:relative}.chip{position:absolute;top:14px;right:14px;border:1.5px solid #f3b6bf;color:var(--up);background:#fff;border-radius:99px;padding:4px 11px;font-size:12px;font-weight:700}.photo{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:center top;border:3px solid #fff;box-shadow:0 0 0 2px var(--ink-2);margin:6px auto 0;display:block;background:#e4e7f6}.logo{height:40px;width:auto;margin:16px auto 0;display:block;border-radius:8px}h1{font-size:27px;font-weight:800;letter-spacing:-.01em;margin-top:14px}.rule{display:flex;align-items:center;gap:10px;color:var(--ink-2);margin:12px 4px 14px;font-size:12px}.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--line)}.role{color:var(--ink-2);font-size:15px;letter-spacing:.12em}.name{font-size:28px;font-weight:800;letter-spacing:.3em;margin:6px 0 20px;padding-left:.3em}.tel{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;justify-content:center;align-items:baseline;text-align:left;width:fit-content;margin:0 auto}.tel dt{font-size:12px;font-weight:700;color:var(--ink-2)}.tel dd{font-size:22px;font-weight:800;letter-spacing:0}.addr{margin-top:16px;font-size:14px;color:var(--ink-2);word-break:keep-all}.flipbtn{margin:22px auto 0;display:inline-flex;align-items:center;gap:8px;background:var(--night);color:#fff;border-radius:99px;padding:13px 26px;font-weight:700;font-size:15px}.flipbtn.light{background:#fff;color:var(--night);margin-top:18px}
+.back-face{position:absolute;inset:0;transform:rotateY(180deg);background:var(--night);color:#fff;overflow:hidden;box-shadow:0 10px 30px rgba(10,15,50,.35);display:flex;flex-direction:column}.back-face h2{font-size:21px;font-weight:800;display:flex;justify-content:space-between;align-items:baseline}.back-face h2 small{font-size:12px;font-weight:500;color:#9aa3d6}.sec{font-size:12px;font-weight:700;color:#8fa0ff;margin:16px 0 8px;padding-bottom:7px;border-bottom:1px solid #2a3166}.deal{background:var(--night-2);border:1px solid #2a3166;border-radius:14px;padding:11px 14px;margin-bottom:8px;display:grid;grid-template-columns:1fr auto;gap:2px 10px}.deal .n{font-weight:800;font-size:16px}.deal .p{font-weight:800;font-size:19px;text-align:right}.deal .m{font-size:12px;color:#9aa3d6}.deal .u{font-size:13px;font-weight:700;color:#ff6b7f;text-align:right}.news{display:block;padding:9px 0;border-bottom:1px solid #222a58}.news:last-of-type{border-bottom:0}.news b{display:block;font-weight:600;font-size:14px;line-height:1.4;word-break:keep-all}.news span{font-size:11.5px;color:#8089bd}.empty{color:#8089bd;font-size:13px;padding:6px 0}.back-links{display:flex;gap:8px;margin-top:12px}.back-links a{flex:1;text-align:center;border:1px solid #3a4390;border-radius:99px;padding:10px 0;font-size:13px;font-weight:700;color:#aeb9ff}.back-foot{margin-top:auto;text-align:center}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:var(--night);color:#fff;border-radius:16px;padding:18px;font-size:19px;font-weight:800;margin-bottom:10px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#fff;border:1px solid #dde0f2;border-radius:16px;padding:16px 8px;font-weight:700;font-size:16px}.btn.kakao{background:var(--kakao);border-color:var(--kakao)}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}.mini{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border:1px solid #dde0f2;border-radius:16px;padding:16px 4px;font-weight:700;font-size:14px}svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.link{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #dde0f2;border-radius:18px;padding:16px;margin-bottom:10px}.link .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}.link .ic.a{background:#e6e8f8;color:var(--ink-2)}.link .ic.b{background:var(--night);color:#fff}.link b{display:block;font-size:17px;font-weight:800}.link span{font-size:13px;color:var(--muted)}.link .go{margin-left:auto;color:#9aa1c8;font-size:22px}
+footer{margin-top:20px;text-align:center;font-size:12px;color:var(--muted);line-height:1.7;word-break:keep-all}.demo-note{background:#fff3cd;color:#6b5200;font-size:12px;text-align:center;padding:6px;border-radius:10px;margin-bottom:10px}.toast{position:fixed;left:50%;bottom:calc(24px + var(--safe-b));transform:translate(-50%,20px);background:var(--night);color:#fff;border-radius:99px;padding:11px 18px;font-size:14px;opacity:0;transition:.3s;pointer-events:none}.toast.on{opacity:1;transform:translate(-50%,0)}@media (prefers-reduced-motion:reduce){.live-badge i{animation:none}.live-tick div{transition:none}.flip{transition:none}}
 </style>
 </head>
 <body>
-
 <div id="demoNote" class="demo-note" hidden>미리보기용 예시 데이터입니다 (실제 시세 아님)</div>
-
-<!-- LIVE -->
 <section class="live" aria-live="polite">
   <div class="live-top"><span class="live-badge"><i></i>LIVE</span><span id="liveDate">광양 최근 아파트 실거래</span></div>
   <div class="live-main"><b id="liveCount">–</b><span id="liveSub">신고가 불러오는 중…</span></div>
   <div class="live-tick" id="liveTick"></div>
 </section>
-
-<!-- Card -->
 <section class="stage" id="stageEl">
   <div class="flip" id="flip">
     <div class="face front" id="front">
@@ -210,7 +51,6 @@ footer{margin-top:20px;text-align:center;font-size:12px;color:var(--muted);line-
         <button class="flipbtn" data-flip aria-controls="back">↻ 눌러서 오늘의 시세 보기</button>
       </div>
     </div>
-
     <div class="face back-face" id="back" aria-label="오늘의 광양 시세">
       <h2>오늘의 광양 <small id="backDate"></small></h2>
       <div class="sec">최근 신고가</div>
@@ -225,11 +65,7 @@ footer{margin-top:20px;text-align:center;font-size:12px;color:var(--muted);line-
     </div>
   </div>
 </section>
-
-<!-- Actions -->
-<a class="cta" href="tel:01071755063">
-  <svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>전화 상담하기
-</a>
+<a class="cta" href="tel:01071755063"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>전화 상담하기</a>
 <div class="row2">
   <a class="btn" href="sms:01071755063"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>문자 보내기</a>
   <a class="btn kakao" href="https://open.kakao.com/o/sdFokymh" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M12 4C7 4 3 7.2 3 11c0 2.4 1.6 4.5 4 5.7L6 21l4.4-2.8c.5.1 1 .1 1.6.1 5 0 9-3.200 9-7S17 4 12 4z"/></svg>카톡 상담</a>
@@ -239,170 +75,52 @@ footer{margin-top:20px;text-align:center;font-size:12px;color:var(--muted);line-
   <button class="mini" id="saveBtn"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-3.500 2.700-6 6-6s6 2.500 6 6M18 8v6M15 11h6"/></svg>연락처 저장</button>
   <button class="mini" id="shareBtn"><svg class="i" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.500"/><circle cx="18" cy="6" r="2.500"/><circle cx="18" cy="18" r="2.500"/><path d="M8.200 11l7.600-4M8.200 13l7.600 4"/></svg>명함 보내기</button>
 </div>
-
-<a class="link" href="market.html">
-  <span class="ic a"><svg class="i" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15l4-4 3 3 5-6"/></svg></span>
-  <span><b>광양 아파트 실거래가</b><span id="marketSub">국토교통부 실거래 자료 · 매일 새벽 6시 갱신</span></span><i class="go">›</i>
-</a>
-<a class="link" href="news.html" target="_blank" rel="noopener">
-  <span class="ic b"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
-  <span><b>광양 부동산 뉴스</b><span>아란 블로그에서 소식 보기</span></span><i class="go">›</i>
-</a>
-
-<footer>
-  아란공인중개사사무소 · 대표 김혜란 · 등록번호 46230-2025-00013<br>
-  전남광주 광양시 중마로 235 1층 · 사업자번호 833-15-02590<br>
-  실거래가: 국토교통부 공개 자료<br>
-  © 2026 아란공인중개사사무소
-</footer>
+<a class="link" href="market.html"><span class="ic a"><svg class="i" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15l4-4 3 3 5-6"/></svg></span><span><b>광양 아파트 실거래가</b><span id="marketSub">국토교통부 실거래 자료 · 매일 새벽 6시 갱신</span></span><i class="go">›</i></a>
+<a class="link" href="news.html" target="_blank" rel="noopener"><span class="ic b"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><span><b>광양 부동산 뉴스</b><span>아란 블로그에서 소식 보기</span></span><i class="go">›</i></a>
+<footer>아란공인중개사사무소 · 대표 김혜란 · 등록번호 46230-2025-00013<br>전남광주 광양시 중마로 235 1층 · 사업자번호 833-15-02590<br>실거래가: 국토교통부 공개 자료<br>© 2026 아란공인중개사사무소</footer>
 <div class="toast" id="toast" role="status"></div>
-
 <script>
-/* ============================================================
-   데이터 연결 안내
-   기존 명함에서 시세·뉴스를 불러오던 코드가 있다면, 그 결과를 아래 형식으로
-   render(data) 에 넘기면 됩니다. (기본값: 같은 폴더의 data.json)
-   {
-     "date": "12월 17일",
-     "count30": 2,            // 30일 신고가 건수
-     "count7": 4,             // 7일 거래 건수 (선택)
-     "total30": 32,           // 30일 전체 거래 건수 (선택)
-     "highs": [ {"name":"단지명","area":"84㎡","floor":"10층","date":"11.30","price":"3억 5,000만","up":"▲2,000만"} ],
-     "updated":"06:02", "trades":[...]  // market.html 용 최근 30일 전체 거래
-     "news":  [ {"title":"기사 제목","source":"언론사","ago":"3시간 전","url":"https://..."} ]
-   }
-   ?demo 를 주소 끝에 붙이면 예시 데이터로 디자인만 미리 볼 수 있습니다.
-   ============================================================ */
-var DATA_URL = 'data.json';
-var DEMO = {
-  date:'12월 17일', count30:2, count7:4, total30:32,
-  highs:[
-    {name:'예시단지 A',area:'84㎡',floor:'12층',date:'12.10',price:'3억 5,000만',up:'▲2,000만'},
-    {name:'예시단지 B',area:'59㎡',floor:'7층',date:'11.28',price:'2억 8,500만',up:'▲1,500만'},
-    {name:'예시단지 C',area:'114㎡',floor:'20층',date:'11.15',price:'5억 2,000만',up:'▲3,000만'}
-  ],
-  news:[
-    {title:'예시 기사 제목이 여기에 두 줄까지 표시됩니다',source:'언론사',ago:'3시간 전',url:'#'},
-    {title:'두 번째 예시 기사 제목',source:'언론사',ago:'8시간 전',url:'#'},
-    {title:'세 번째 예시 기사 제목',source:'언론사',ago:'1일 전',url:'#'}
-  ]
-};
-
-var $ = function(id){return document.getElementById(id)};
+var DATA_URL='data.json';
+var DEMO={date:'12월 17일',count30:2,count7:4,total30:32,highs:[{name:'예시단지 A',area:'84㎡',floor:'12층',date:'12.10',price:'3억 5,000만',up:'▲2,000만'},{name:'예시단지 B',area:'59㎡',floor:'7층',date:'11.28',price:'2억 8,500만',up:'▲1,500만'},{name:'예시단지 C',area:'114㎡',floor:'20층',date:'11.15',price:'5억 2,000만',up:'▲3,000만'}],news:[{title:'예시 기사 제목이 여기에 두 줄까지 표시됩니다',source:'언론사',ago:'3시간 전',url:'#'},{title:'두 번째 예시 기사 제목',source:'언론사',ago:'8시간 전',url:'#'},{title:'세 번째 예시 기사 제목',source:'언론사',ago:'1일 전',url:'#'}]};
+var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-
-/* flip */
 var flip=$('flip'), front=$('front'), back=$('back');
-function sizeStage(){ back.style.height = front.offsetHeight+'px'; flip.style.minHeight = front.offsetHeight+'px'; }
-var reduce = matchMedia('(prefers-reduced-motion:reduce)').matches, busy=false;
+function sizeStage(){ back.style.height=front.offsetHeight+'px'; flip.style.minHeight=front.offsetHeight+'px'; }
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches, busy=false;
 function setFlip(on){
   if(busy) return; busy=true;
   front.style.visibility='visible'; back.style.visibility='visible';
   if(on){ back.style.height='auto'; var h=Math.max(back.scrollHeight,front.offsetHeight); back.style.height=h+'px'; flip.style.minHeight=h+'px'; }
   else sizeStage();
   flip.classList.toggle('back',on);
-  function done(){
-    front.style.visibility = on ? 'hidden':'visible';
-    back.style.visibility = on ? 'visible':'hidden';
-    busy=false;
-  }
   window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
-  if(reduce || !flip.animate){ done(); return; }
-  var a=on?0:180, z=on?180:0, dir=on?-1:1;
-  var spin=flip.animate([
-    {transform:'rotateY('+a+'deg) rotateZ(0deg)'},
-    {transform:'rotateY('+(a+(z-a)*0.5)+'deg) rotateZ('+(5*dir)+'deg)',offset:.5},
-    {transform:'rotateY('+(a+(z-a)*1.06)+'deg) rotateZ('+(-1.5*dir)+'deg)',offset:.88},
-    {transform:'rotateY('+z+'deg) rotateZ(0deg)'}
-  ],{duration:900,easing:'cubic-bezier(.45,.05,.25,1)'});
-  $('stageEl').animate([
-    {transform:'scale(1) translateY(0)'},
-    {transform:'scale(1.07) translateY(-10px)',offset:.45},
-    {transform:'scale(1) translateY(0)'}
-  ],{duration:900,easing:'ease-in-out'});
-  spin.onfinish=done; spin.oncancel=done;
+  if(!reduce && $('stageEl').animate){ $('stageEl').animate([{transform:'scale(1) translateY(0)'},{transform:'scale(1.05) translateY(-10px)',offset:.45},{transform:'scale(1) translateY(0)'}],{duration:900,easing:'ease-in-out'}); }
+  setTimeout(function(){ front.style.visibility=on?'hidden':'visible'; back.style.visibility=on?'visible':'hidden'; busy=false; }, reduce?0:900);
 }
-document.querySelectorAll('[data-flip]').forEach(function(b){
-  b.addEventListener('click',function(){ setFlip(!flip.classList.contains('back')); });
-});
-$('tap').addEventListener('click',function(){ setFlip(true); });
-$('tap').addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); setFlip(true); } });
-/* 처음 한 번, 눌러보라는 뜻으로 살짝 흔들기 */
-window.addEventListener('load',function(){
-  if(reduce || !flip.animate) return;
-  setTimeout(function(){ if(!busy && !flip.classList.contains('back')) flip.animate(
-    [{transform:'rotateY(0)'},{transform:'rotateY(-14deg)',offset:.3},{transform:'rotateY(9deg)',offset:.62},{transform:'rotateY(0)'}],
-    {duration:1100,easing:'ease-in-out'}); },900);
-});
-back.style.visibility='hidden';
-window.addEventListener('load',sizeStage);
+document.querySelectorAll('[data-flip]').forEach(function(b){b.addEventListener('click',function(){setFlip(!flip.classList.contains('back'));});});
+$('tap').addEventListener('click',function(){setFlip(true)});
+$('tap').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();setFlip(true);}});
+window.addEventListener('load',function(){back.style.visibility='hidden';sizeStage();if(reduce||!flip.animate)return;setTimeout(function(){if(!busy&&!flip.classList.contains('back')) flip.animate([{transform:'rotateY(0)'},{transform:'rotateY(-14deg)',offset:.3},{transform:'rotateY(9deg)',offset:.62},{transform:'rotateY(0)'}],{duration:1100,easing:'ease-in-out'})},900);});
 window.addEventListener('resize',function(){ if(!flip.classList.contains('back')) sizeStage(); });
-
-/* render */
 function render(d){
   var hs=d.highs||[], ns=d.news||[];
-  $('liveDate').textContent = (d.date||'')+' 기준 · 광양'+(d.updated?' · '+d.updated+' 갱신':'');
-  $('liveCount').textContent = (d.count30!=null? d.count30:hs.length)+'건';
-  $('liveSub').textContent = '30일 신고가'+(d.count7!=null?' · 7일 거래 '+d.count7+'건':'');
-  $('chip').textContent = '▲ 30일 신고가 '+(d.count30!=null?d.count30:hs.length)+'건';
-  $('backDate').textContent = d.date ? d.date+(d.updated?' '+d.updated:' 아침')+' 갱신':'';
+  $('liveDate').textContent=(d.date||'')+' 기준 · 광양'+(d.updated?' · '+d.updated+' 갱신':'');
+  $('liveCount').textContent=(d.count30!=null?d.count30:hs.length)+'건';
+  $('liveSub').textContent='30일 신고가'+(d.count7!=null?' · 7일 거래 '+d.count7+'건':'');
+  $('chip').textContent='▲ 30일 신고가 '+(d.count30!=null?d.count30:hs.length)+'건';
+  $('backDate').textContent=d.date?d.date+(d.updated?' '+d.updated:' 아침')+' 갱신':'';
   if(d.total30!=null) $('marketSub').textContent='최근 30일 거래 '+d.total30+'건 · 매일 새벽 6시 갱신';
-
-  $('deals').innerHTML = hs.length ? hs.map(function(h){
-    return '<div class="deal"><span class="n">'+esc(h.name)+'</span><span class="p">'+esc(h.price)+'</span>'+
-      '<span class="m">'+esc([h.area,h.floor,h.date].filter(Boolean).join(' · '))+'</span><span class="u">'+esc(h.up||'')+'</span></div>';
-  }).join('') : '<p class="empty">최근 30일 신고가가 없습니다.</p>';
-
-  $('news').innerHTML = ns.length ? ns.slice(0,3).map(function(n){
-    return '<a class="news" href="'+esc(n.url||'#')+'" target="_blank" rel="noopener"><b>'+esc(n.title)+'</b><span>'+esc([n.source,n.ago].filter(Boolean).join(' · '))+'</span></a>';
-  }).join('') : '<p class="empty">최근 부동산 소식이 없습니다.</p>';
-
-  /* LIVE ticker */
-  var t=$('liveTick'); t.innerHTML='';
-  hs.slice(0,3).forEach(function(h,i){
-    var div=document.createElement('div');
-    div.innerHTML='<em>신고가</em>'+esc(h.name)+' '+esc(h.area||'')+' '+esc(h.price)+' <strong>'+esc(h.up||'')+'</strong>';
-    t.appendChild(div);
-  });
-  var items=t.children, k=0;
-  if(items.length){ items[0].classList.add('on');
-    if(items.length>1 && !matchMedia('(prefers-reduced-motion:reduce)').matches){
-      setInterval(function(){ items[k].classList.remove('on'); k=(k+1)%items.length; items[k].classList.add('on'); },3200);
-    }
-  }
+  $('deals').innerHTML=hs.length?hs.map(function(h){return '<div class="deal"><span class="n">'+esc(h.name)+'</span><span class="p">'+esc(h.price)+'</span><span class="m">'+esc([h.area,h.floor,h.date].filter(Boolean).join(' · '))+'</span><span class="u">'+esc(h.up||'')+'</span></div>';}).join(''):'<p class="empty">최근 30일 신고가가 없습니다.</p>';
+  $('news').innerHTML=ns.length?ns.slice(0,3).map(function(n){return '<a class="news" href="'+esc(n.url||'#')+'" target="_blank" rel="noopener"><b>'+esc(n.title)+'</b><span>'+esc([n.source,n.ago].filter(Boolean).join(' · '))+'</span></a>';}).join(''):'<p class="empty">최근 부동산 소식이 없습니다.</p>';
+  var t=$('liveTick'); t.innerHTML=''; hs.slice(0,3).forEach(function(h){var div=document.createElement('div'); div.innerHTML='<em>신고가</em>'+esc(h.name)+' '+esc(h.area||'')+' '+esc(h.price)+' <strong>'+esc(h.up||'')+'</strong>'; t.appendChild(div);});
+  var items=t.children, k=0; if(items.length){items[0].classList.add('on'); if(items.length>1&&!matchMedia('(prefers-reduced-motion:reduce)').matches){setInterval(function(){items[k].classList.remove('on'); k=(k+1)%items.length; items[k].classList.add('on');},3200);}}
   if(flip.classList.contains('back')) setFlip(true); else sizeStage();
 }
-
-function fail(){
-  $('liveCount').textContent='–';
-  $('liveSub').textContent='시세를 불러오지 못했어요. 아래 실거래가 전체 보기를 눌러주세요.';
-  $('deals').innerHTML='<p class="empty">시세를 불러오지 못했습니다. 실거래가 전체에서 확인해 주세요.</p>';
-  $('news').innerHTML='<p class="empty">뉴스는 아란 블로그에서 확인할 수 있어요.</p>';
-}
-
-if(/[?&]demo\b/.test(location.search)){ $('demoNote').hidden=false; render(DEMO); }
-else fetch(DATA_URL+'?t='+Date.now(),{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(render).catch(fail);
-
-/* toast */
+function fail(){ $('liveCount').textContent='–'; $('liveSub').textContent='시세를 불러오지 못했어요. 아래 실거래가 전체 보기를 눌러주세요.'; $('deals').innerHTML='<p class="empty">시세를 불러오지 못했습니다. 실거래가 전체에서 확인해 주세요.</p>'; $('news').innerHTML='<p class="empty">뉴스는 아란 블로그에서 확인할 수 있어요.</p>'; }
+if(/[?&]demo\b/.test(location.search)){ $('demoNote').hidden=false; render(DEMO); } else { fetch(DATA_URL+'?t='+Date.now(),{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('data.json not found'); return r.json(); }).then(render).catch(fail); }
 function toast(m){ var t=$('toast'); t.textContent=m; t.classList.add('on'); setTimeout(function(){t.classList.remove('on')},2200); }
-
-/* 연락처 저장 (vCard) */
-$('saveBtn').addEventListener('click',function(){
-  var v='BEGIN:VCARD\nVERSION:3.0\nFN:김혜란 대표 (아란공인중개사사무소)\nN:김;혜란;;;\nORG:아란공인중개사사무소\nTITLE:대표 공인중개사\nTEL;TYPE=CELL:010-7175-5063\nTEL;TYPE=WORK:061-913-2489\nADR;TYPE=WORK:;;중마로 235 1층;광양시;전남;;대한민국\nURL:https://aran-realty2489.github.io/aran-card/\nEND:VCARD';
-  var a=document.createElement('a');
-  a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'}));
-  a.download='아란공인중개사사무소_김혜란.vcf';
-  document.body.appendChild(a); a.click(); a.remove();
-  toast('연락처 파일을 저장했어요');
-});
-
-/* 명함 보내기 */
-$('shareBtn').addEventListener('click',function(){
-  var url=location.origin+location.pathname;
-  if(navigator.share){ navigator.share({title:document.title,text:'오늘의 광양 시세가 담기는 명함',url:url}).catch(function(){}); }
-  else if(navigator.clipboard){ navigator.clipboard.writeText(url).then(function(){toast('명함 주소를 복사했어요')}); }
-  else { prompt('명함 주소',url); }
-});
+$('saveBtn').addEventListener('click',function(){ var v='BEGIN:VCARD\nVERSION:3.0\nFN:김혜란 대표 (아란공인중개사사무소)\nN:김;혜란;;;\nORG:아란공인중개사사무소\nTITLE:대표 공인중개사\nTEL;TYPE=CELL:010-7175-5063\nTEL;TYPE=WORK:061-913-2489\nADR;TYPE=WORK:;;중마로 235 1층;광양시;전남;;대한민국\nURL:https://aran-realty2489.github.io/aran-card/\nEND:VCARD'; var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'})); a.download='아란공인중개사사무소_김혜란.vcf'; document.body.appendChild(a); a.click(); a.remove(); toast('연락처 파일을 저장했어요'); });
+$('shareBtn').addEventListener('click',function(){ var url=location.origin+location.pathname; if(navigator.share){ navigator.share({title:document.title,text:'오늘의 광양 시세가 담기는 명함',url:url}).catch(function(){}); } else if(navigator.clipboard){ navigator.clipboard.writeText(url).then(function(){toast('명함 주소를 복사했어요')}); } else { prompt('명함 주소',url); } });
 </script>
 </body>
 </html>
