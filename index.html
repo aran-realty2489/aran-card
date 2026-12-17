@@ -23,6 +23,17 @@ a{color:inherit;text-decoration:none}button{font-family:inherit;font-size:inheri
 .cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:var(--night);color:#fff;border-radius:16px;padding:18px;font-size:19px;font-weight:800;margin-bottom:10px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#fff;border:1px solid #dde0f2;border-radius:16px;padding:16px 8px;font-weight:700;font-size:16px}.btn.kakao{background:var(--kakao);border-color:var(--kakao)}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}.mini{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border:1px solid #dde0f2;border-radius:16px;padding:16px 4px;font-weight:700;font-size:14px}svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .link{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #dde0f2;border-radius:18px;padding:16px;margin-bottom:10px}.link .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}.link .ic.a{background:#e6e8f8;color:var(--ink-2)}.link .ic.b{background:var(--night);color:#fff}.link b{display:block;font-size:17px;font-weight:800}.link span{font-size:13px;color:var(--muted)}.link .go{margin-left:auto;color:#9aa1c8;font-size:22px}
 footer{margin-top:20px;text-align:center;font-size:12px;color:var(--muted);line-height:1.7;word-break:keep-all}.demo-note{background:#fff3cd;color:#6b5200;font-size:12px;text-align:center;padding:6px;border-radius:10px;margin-bottom:10px}.toast{position:fixed;left:50%;bottom:calc(24px + var(--safe-b));transform:translate(-50%,20px);background:var(--night);color:#fff;border-radius:99px;padding:11px 18px;font-size:14px;opacity:0;transition:.3s;pointer-events:none}.toast.on{opacity:1;transform:translate(-50%,0)}@media (prefers-reduced-motion:reduce){.live-badge i{animation:none}.live-tick div{transition:none}.flip{transition:none}}
+
+.stage{perspective:1100px;perspective-origin:50% 50%;overflow:visible}
+.flip{display:grid;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transition:none!important;will-change:transform}
+.face{grid-area:1/1;position:relative;inset:auto;height:auto!important;min-width:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.front{transform:rotateY(0deg) translateZ(1px)}
+.back-face{transform:rotateY(180deg) translateZ(1px);overflow:visible}
+.flip:not(.back) .back-face,.flip.back .front{pointer-events:none}
+.flip.spinning .face{pointer-events:none}
+@keyframes spinForward{0%{transform:rotateY(0deg) rotateZ(0deg) translateY(0px) scale(1)}45%{transform:rotateY(243deg) rotateZ(-12deg) translateY(-15px) scale(1.06)}100%{transform:rotateY(540deg) rotateZ(0deg) translateY(0px) scale(1)}}
+@keyframes spinBack{0%{transform:rotateY(180deg) rotateZ(0deg) translateY(0px) scale(1)}45%{transform:rotateY(423deg) rotateZ(12deg) translateY(-15px) scale(1.06)}100%{transform:rotateY(720deg) rotateZ(0deg) translateY(0px) scale(1)}}
+.statuslink{display:block;color:#aeb9ff;text-decoration:underline;margin-top:7px;font-size:12px}.front-in{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}.rule{width:100%}.live-main b{font-size:25px}.live-tick{height:auto;min-height:22px}.live-tick div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.flipbtn{flex-shrink:0}
 </style>
 </head>
 <body>
@@ -84,91 +95,45 @@ var DATA_URL='data.json';
 var DEMO={date:'12월 17일',count30:2,count7:4,total30:32,highs:[{name:'예시단지 A',area:'84㎡',floor:'12층',date:'12.10',price:'3억 5,000만',up:'▲2,000만'},{name:'예시단지 B',area:'59㎡',floor:'7층',date:'11.28',price:'2억 8,500만',up:'▲1,500만'},{name:'예시단지 C',area:'114㎡',floor:'20층',date:'11.15',price:'5억 2,000만',up:'▲3,000만'}],news:[{title:'예시 기사 제목이 여기에 두 줄까지 표시됩니다',source:'언론사',ago:'3시간 전',url:'#'},{title:'두 번째 예시 기사 제목',source:'언론사',ago:'8시간 전',url:'#'},{title:'세 번째 예시 기사 제목',source:'언론사',ago:'1일 전',url:'#'}]};
 var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-var flip=$('flip'), front=$('front'), back=$('back');
-function sizeStage(){ back.style.height=front.offsetHeight+'px'; flip.style.minHeight=front.offsetHeight+'px'; }
-var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches, busy=false;
+var flip=$('flip'), front=$('front'), back=$('back'), busy=false;
+var tickerTimer;
 function setFlip(on){
-  if(busy || on===flip.classList.contains('back')) return;
-  busy=true;
-
-  front.style.visibility='visible';
-  back.style.visibility='visible';
-
-  back.style.height='auto';
-  var h=Math.max(back.scrollHeight,front.offsetHeight);
-  back.style.height=h+'px';
-  flip.style.minHeight=h+'px';
-
-  if(!document.getElementById('aranSpinStyle')){
-    var style=document.createElement('style');
-    style.id='aranSpinStyle';
-    style.textContent=`
-      @keyframes aranSpinForward {
-        0% {transform:rotateY(0deg);}
-        45% {transform:rotateY(243deg) rotateZ(-12deg) translateY(-15px) scale(1.06);}
-        100% {transform:rotateY(540deg);}
-      }
-      @keyframes aranSpinBackward {
-        0% {transform:rotateY(180deg);}
-        45% {transform:rotateY(423deg) rotateZ(12deg) translateY(-15px) scale(1.06);}
-        100% {transform:rotateY(720deg);}
-      }
-    `;
-    document.head.appendChild(style);
-  }
-
-  if(flip.getAnimations){
-    flip.getAnimations().forEach(function(a){
-      a.cancel();
-    });
-  }
-
-  flip.style.transition='none';
-  flip.style.animation='none';
-  void flip.offsetWidth;
-
-  var finished=false;
-  function done(){
-    if(finished) return;
-    finished=true;
-    flip.classList.toggle('back',on);
-    flip.style.animation='none';
-    front.style.visibility=on?'hidden':'visible';
-    back.style.visibility=on?'visible':'hidden';
-    if(!on) sizeStage();
-    busy=false;
-  }
-
-  flip.addEventListener('animationend',done,{once:true});
-
-  flip.style.animation=
-    (on?'aranSpinForward':'aranSpinBackward')
-    +' 1.5s cubic-bezier(.4,.1,.25,1) both';
-
-  setTimeout(done,1700);
+ if(busy || on===flip.classList.contains('back')) return;
+ busy=true; flip.classList.add('spinning');
+ var done=false, timer;
+ function finish(){if(done)return;done=true;clearTimeout(timer);flip.removeEventListener('animationend',finish);flip.classList.toggle('back',on);flip.style.animation='none';flip.classList.remove('spinning');front.inert=on;back.inert=!on;busy=false;}
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){finish();return;}
+ flip.style.animation='none';void flip.offsetWidth;
+ flip.addEventListener('animationend',finish);
+ flip.style.animation=(on?'spinForward':'spinBack')+' 1.5s cubic-bezier(.4,.1,.25,1) both';
+ timer=setTimeout(finish,1700);
 }
-
-document.querySelectorAll('[data-flip]').forEach(function(b){b.addEventListener('click',function(){setFlip(!flip.classList.contains('back'));});});
+back.inert=true;
+document.querySelectorAll('[data-flip]').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();setFlip(!flip.classList.contains('back'));});});
 $('tap').addEventListener('click',function(){setFlip(true)});
-$('tap').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();setFlip(true);}});
-window.addEventListener('load',function(){back.style.visibility='hidden';sizeStage();if(reduce||!flip.animate)return;setTimeout(function(){if(!busy&&!flip.classList.contains('back')) flip.animate([{transform:'rotateY(0)'},{transform:'rotateY(-14deg)',offset:.3},{transform:'rotateY(9deg)',offset:.62},{transform:'rotateY(0)'}],{duration:1100,easing:'ease-in-out'})},900);});
-window.addEventListener('resize',function(){ if(!flip.classList.contains('back')) sizeStage(); });
+$('tap').addEventListener('keydown',function(e){if(e.target===this&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setFlip(true);}});
+function safeUrl(u){try{var v=new URL(u);return ['https:','http:'].includes(v.protocol)?v.href:'#';}catch(e){return '#';}}
 function render(d){
-  var hs=d.highs||[], ns=d.news||[];
-  $('liveDate').textContent=(d.date||'')+' 기준 · 광양'+(d.updated?' · '+d.updated+' 갱신':'');
-  $('liveCount').textContent=(d.count30!=null?d.count30:hs.length)+'건';
-  $('liveSub').textContent='30일 신고가'+(d.count7!=null?' · 7일 거래 '+d.count7+'건':'');
-  $('chip').textContent='▲ 30일 신고가 '+(d.count30!=null?d.count30:hs.length)+'건';
-  $('backDate').textContent=d.date?d.date+(d.updated?' '+d.updated:' 아침')+' 갱신':'';
-  if(d.total30!=null) $('marketSub').textContent='최근 30일 거래 '+d.total30+'건 · 매일 새벽 6시 갱신';
-  $('deals').innerHTML=hs.length?hs.map(function(h){return '<div class="deal"><span class="n">'+esc(h.name)+'</span><span class="p">'+esc(h.price)+'</span><span class="m">'+esc([h.area,h.floor,h.date].filter(Boolean).join(' · '))+'</span><span class="u">'+esc(h.up||'')+'</span></div>';}).join(''):'<p class="empty">최근 30일 신고가가 없습니다.</p>';
-  $('news').innerHTML=ns.length?ns.slice(0,3).map(function(n){return '<a class="news" href="'+esc(n.url||'#')+'" target="_blank" rel="noopener"><b>'+esc(n.title)+'</b><span>'+esc([n.source,n.ago].filter(Boolean).join(' · '))+'</span></a>';}).join(''):'<p class="empty">최근 부동산 소식이 없습니다.</p>';
-  var t=$('liveTick'); t.innerHTML=''; hs.slice(0,3).forEach(function(h){var div=document.createElement('div'); div.innerHTML='<em>신고가</em>'+esc(h.name)+' '+esc(h.area||'')+' '+esc(h.price)+' <strong>'+esc(h.up||'')+'</strong>'; t.appendChild(div);});
-  var items=t.children, k=0; if(items.length){items[0].classList.add('on'); if(items.length>1&&!matchMedia('(prefers-reduced-motion:reduce)').matches){setInterval(function(){items[k].classList.remove('on'); k=(k+1)%items.length; items[k].classList.add('on');},3200);}}
-  if(flip.classList.contains('back')) setFlip(true); else sizeStage();
+ var hs=Array.isArray(d.highs)?d.highs:[], ns=Array.isArray(d.news)?d.news:[], ts=Array.isArray(d.trades)?d.trades:[];
+ var valid=typeof d.total30==='number' && !!d.updatedAt && d.tradeStatus!=='missing_key' && (d.tradeStatus==='ok'||(d.tradeStatus==='error' && !!d.updatedAt));
+ var stale=valid&&d.tradeStatus!=='ok';
+ $('liveDate').textContent=valid?'광양 · '+(d.date||'')+' '+(d.updated||'')+(stale?' 마지막 성공':' 갱신'):'광양 아파트 실거래 · 수집 대기';
+ $('liveCount').textContent=valid?d.total30+'건':'—';
+ $('liveSub').textContent=valid?'최근 30일 거래 · 신고가 '+d.count30+'건'+(stale?' · 갱신 실패':''):'국토부 자료 아직 미수집 (0건 아님)';
+ $('chip').textContent=valid?'최근 30일 거래 '+d.total30+'건':'광양 실거래 확인';
+ $('backDate').textContent=valid?(d.date||'')+' '+(d.updated||'')+(stale?' 마지막 성공':' 갱신'):'실거래 갱신 대기';
+ $('marketSub').textContent=valid?'최근 30일 거래 '+d.total30+'건 · '+(stale?'마지막 정상 자료':'매일 오전 6시 갱신 시도'):'국토부 실거래 자료 · 수집 대기 중';
+ var rows=hs.length?hs:ts.slice(0,3);
+ document.querySelector('#deals').previousElementSibling.textContent=hs.length?'최근 신고가 (24개월 비교)':'최근 실거래';
+ $('deals').innerHTML=valid?(rows.length?rows.map(function(h){return '<div class="deal"><span class="n">'+esc(h.name)+'</span><span class="p">'+esc(h.price)+'</span><span class="m">'+esc([h.area,h.floor,h.date].filter(Boolean).join(' · '))+'</span><span class="u">'+esc(h.up||'')+'</span></div>';}).join(''):'<p class="empty">조회된 최근 30일 거래가 없습니다.</p>'):'<p class="empty">국토부 자료 수집에 아직 성공하지 못했습니다. <a class="statuslink" href="https://rt.molit.go.kr/" target="_blank" rel="noopener">국토부 실거래가 직접 확인</a></p>';
+ $('news').innerHTML=ns.length?ns.slice(0,3).map(function(n){return '<a class="news" href="'+esc(safeUrl(n.url))+'" target="_blank" rel="noopener"><b>'+esc(n.title)+'</b><span>'+esc([n.source,n.ago].filter(Boolean).join(' · '))+'</span></a>';}).join(''):'<p class="empty">'+(d.newsStatus==='ok'?'조회된 뉴스 없음':'뉴스 갱신 대기 중')+'</p>';
+ if(d.newsStatus==='error'&&ns.length) $('news').insertAdjacentHTML('afterbegin','<p class="empty">이전 뉴스 · 최신 갱신 실패</p>');
+ clearInterval(tickerTimer);var t=$('liveTick');t.innerHTML='';
+ if(valid)rows.forEach(function(h){var div=document.createElement('div');div.innerHTML='<em>'+(h.high||hs.length?'신고가':'실거래')+'</em>'+esc(h.name)+' '+esc(h.area||'')+' '+esc(h.price);t.appendChild(div);});
+ var items=t.children,k=0;if(items.length){items[0].classList.add('on');if(items.length>1)tickerTimer=setInterval(function(){items[k].classList.remove('on');k=(k+1)%items.length;items[k].classList.add('on');},3200);}
 }
-function fail(){ $('liveCount').textContent='–'; $('liveSub').textContent='시세를 불러오지 못했어요. 아래 실거래가 전체 보기를 눌러주세요.'; $('deals').innerHTML='<p class="empty">시세를 불러오지 못했습니다. 실거래가 전체에서 확인해 주세요.</p>'; $('news').innerHTML='<p class="empty">뉴스는 아란 블로그에서 확인할 수 있어요.</p>'; }
-if(/[?&]demo\b/.test(location.search)){ $('demoNote').hidden=false; render(DEMO); } else { fetch(DATA_URL+'?t='+Date.now(),{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('data.json not found'); return r.json(); }).then(render).catch(fail); }
+function refresh(){fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw Error();return r.json();}).then(render).catch(function(){ $('liveSub').textContent='자료 연결 실패 · 재접속 시 확인'; });}
+render({});refresh();setInterval(refresh,60000);
 function toast(m){ var t=$('toast'); t.textContent=m; t.classList.add('on'); setTimeout(function(){t.classList.remove('on')},2200); }
 $('saveBtn').addEventListener('click',function(){ var v='BEGIN:VCARD\nVERSION:3.0\nFN:김혜란 대표 (아란공인중개사사무소)\nN:김;혜란;;;\nORG:아란공인중개사사무소\nTITLE:대표 공인중개사\nTEL;TYPE=CELL:010-7175-5063\nTEL;TYPE=WORK:061-913-2489\nADR;TYPE=WORK:;;중마로 235 1층;광양시;전남;;대한민국\nURL:https://aran-realty2489.github.io/aran-card/\nEND:VCARD'; var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'})); a.download='아란공인중개사사무소_김혜란.vcf'; document.body.appendChild(a); a.click(); a.remove(); toast('연락처 파일을 저장했어요'); });
 $('shareBtn').addEventListener('click',function(){ var url=location.origin+location.pathname; if(navigator.share){ navigator.share({title:document.title,text:'오늘의 광양 시세가 담기는 명함',url:url}).catch(function(){}); } else if(navigator.clipboard){ navigator.clipboard.writeText(url).then(function(){toast('명함 주소를 복사했어요')}); } else { prompt('명함 주소',url); } });
