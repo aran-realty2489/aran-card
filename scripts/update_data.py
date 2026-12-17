@@ -14,7 +14,7 @@ from email.utils import parsedate_to_datetime
 
 KST = dt.timezone(dt.timedelta(hours=9))
 LAWD_CD = "46230"
-TRADE_API = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"
+TRADE_API = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade"
 HISTORY_MONTHS = 24
 
 OUT = os.path.join(
