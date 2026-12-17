@@ -1,9 +1,9 @@
 {
-  "date": "실거래 갱신 대기 중",
-  "updated": "",
-  "count30": null,
-  "count7": null,
-  "total30": null,
+  "date": "12월 18일",
+  "updated": "00:45",
+  "count30": 0,
+  "count7": 0,
+  "total30": 0,
   "highs": [],
   "trades": [],
   "news": [
@@ -12,6 +12,12 @@
       "source": "핀포인트뉴스",
       "ago": "2026.12.17",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UengtVGVxZXRjcklYbjM4VFNGTGp1dk5ZLTFzQTdqX3NJLTNhXzd1TUpGVjVmRG9uQTE5QnVRN0pzRVd1amZxbnZSc05zTjVOQzBFZE95elZBN28tNjdDZzd4WF9lNWtHOElXNFA0aWlEX1nSAXdBVV95cUxOUEIybEVnUFozUG1SbXVsSlhrN1Z3ekJhYUR0VTlpeDJwTEFsV0lhcjJsTXRsZEoyRlpwZFpuNUNNRGhpbllkTzNqSVZHU1VQWDJ1bXFzVWg0Z256VlZibTR3dFFEa1NIa2xIRTg0STVQbFJWOE5qTQ?oc=5"
+    },
+    {
+      "title": "광양중앙초, 남동윤 작가 초청강연 운영",
+      "source": "광양만신문",
+      "ago": "2026.12.17",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CS3lZYUlneThEczhMN2h3cUdpSk10QUxOQjYzeTVOa2tva2tUUnlVRlNNOFhQcWNUbWpTVUtfNXRuQzRNUUdvSmxFVzlrVUt5Y3YybFNVM3lsWThEQks5M2M5RVRHUmpV0gFsQVVfeXFMUHJHZDFGWkgwNl81eDliR0xfQUs5bTVHUVhzQjMyYzZUVGswRlhzV19KQjItbUhlTnFyRldZSzNMZm4tUl9qZUg3N1d3ZmREVWFiUkVmaWd2WW1TVW8tWmNldUx0dDV4M013Ymdm?oc=5"
     },
     {
       "title": "벨로크, 포스코그룹에 방화벽 정책관리 솔루션 FOCS 공급",
@@ -24,12 +30,6 @@
       "source": "뉴스미터",
       "ago": "2026.12.17",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zdTl4WlNCeWwzRThuNkdzX3hPSm5qNzNRdWs3bVNpM19hYU0ycEFMY2MwZzFQXzB6WHhGS0dDQWVrRFl4dkt3Y185NUlUOHBR?oc=5"
-    },
-    {
-      "title": "한국공인중개사협회 구미시지회, 이웃돕기 성금 1천만 원 구미시에 기탁",
-      "source": "뉴스미터",
-      "ago": "2026.12.17",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjb1VHTkhYQy1FcEU1cHJNV1ByajBma0swRWJYbmFvaXZacnR0M05tN2dtcnQzUGZhX2txcWtIdjhGNjJveWJTQTlOWFM5UzhT?oc=5"
     },
     {
       "title": "광양시, 투자유치 종합평가 '대상'…1조6646억 투자협약",
@@ -69,7 +69,8 @@
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-17T23:59+09:00",
-  "tradeStatus": "error",
-  "lastAttemptAt": "2026-12-17T23:59+09:00"
+  "newsUpdatedAt": "2026-12-18T00:45+09:00",
+  "tradeStatus": "ok",
+  "lastAttemptAt": "2026-12-18T00:45+09:00",
+  "updatedAt": "2026-12-18T00:45+09:00"
 }
