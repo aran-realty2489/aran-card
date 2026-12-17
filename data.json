@@ -1,10 +1,21 @@
 {
   "date": "12월 18일",
-  "updated": "01:12",
-  "count30": 20,
-  "count7": 11,
-  "total30": 103,
+  "updated": "06:35",
+  "count30": 22,
+  "count7": 18,
+  "total30": 112,
   "highs": [
+    {
+      "name": "광양동문디이스트",
+      "dong": "마동",
+      "area": "84.9081㎡",
+      "floor": "14층",
+      "date": "12.16",
+      "price": "2억 8,550만",
+      "pricen": 28550,
+      "high": true,
+      "up": "▲250만"
+    },
     {
       "name": "광양센트럴자이",
       "dong": "성황동",
@@ -26,20 +37,64 @@
       "pricen": 30000,
       "high": true,
       "up": "▲600만"
-    },
-    {
-      "name": "대림",
-      "dong": "광양읍 덕례리",
-      "area": "37.35㎡",
-      "floor": "5층",
-      "date": "12.11",
-      "price": "4,900만",
-      "pricen": 4900,
-      "high": true,
-      "up": "▲100만"
     }
   ],
   "trades": [
+    {
+      "name": "사랑",
+      "dong": "금호동",
+      "area": "83.205㎡",
+      "floor": "7층",
+      "date": "12.17",
+      "price": "9,000만",
+      "pricen": 9000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양센트럴자이",
+      "dong": "성황동",
+      "area": "74.9916㎡",
+      "floor": "19층",
+      "date": "12.16",
+      "price": "3억 1,500만",
+      "pricen": 31500,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양동문디이스트",
+      "dong": "마동",
+      "area": "84.9081㎡",
+      "floor": "14층",
+      "date": "12.16",
+      "price": "2억 8,550만",
+      "pricen": 28550,
+      "high": true,
+      "up": "▲250만"
+    },
+    {
+      "name": "수하임1차",
+      "dong": "중동",
+      "area": "59.5627㎡",
+      "floor": "5층",
+      "date": "12.16",
+      "price": "1억 3,000만",
+      "pricen": 13000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "금광블루빌",
+      "dong": "마동",
+      "area": "84.91㎡",
+      "floor": "14층",
+      "date": "12.16",
+      "price": "1억 2,000만",
+      "pricen": 12000,
+      "high": false,
+      "up": ""
+    },
     {
       "name": "남해오네뜨",
       "dong": "광양읍 용강리",
@@ -59,6 +114,17 @@
       "date": "12.15",
       "price": "8,400만",
       "pricen": 8400,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "목성주공",
+      "dong": "광양읍 목성리",
+      "area": "40.45㎡",
+      "floor": "3층",
+      "date": "12.15",
+      "price": "3,000만",
+      "pricen": 3000,
       "high": false,
       "up": ""
     },
@@ -160,6 +226,17 @@
       "pricen": 4600,
       "high": false,
       "up": ""
+    },
+    {
+      "name": "주공",
+      "dong": "광영동",
+      "area": "39.69㎡",
+      "floor": "3층",
+      "date": "12.12",
+      "price": "3,300만",
+      "pricen": 3300,
+      "high": true,
+      "up": "▲1,675만"
     },
     {
       "name": "무등파크",
@@ -382,6 +459,17 @@
       "up": ""
     },
     {
+      "name": "대광로제비앙3차",
+      "dong": "중동",
+      "area": "84.9673㎡",
+      "floor": "17층",
+      "date": "12.06",
+      "price": "2억 2,300만",
+      "pricen": 22300,
+      "high": false,
+      "up": ""
+    },
+    {
       "name": "덕진광양의봄",
       "dong": "광양읍 구산리",
       "area": "59.9576㎡",
@@ -521,6 +609,17 @@
       "date": "12.03",
       "price": "5,500만",
       "pricen": 5500,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "성호1차",
+      "dong": "중동",
+      "area": "59.94㎡",
+      "floor": "7층",
+      "date": "12.03",
+      "price": "5,400만",
+      "pricen": 5400,
       "high": false,
       "up": ""
     },
@@ -1192,11 +1291,17 @@
       "source": "NSP통신",
       "ago": "2026.12.17",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84R2JMVVBrd1NjYS12bHlrOU92TFlwUHFKQ3FkSnZCT2dUZUhvQVZSaUlCNnI0dkVmTVV5U28tNE5sWVduRlhhdDNvajdsYjNQYUROSXN3X2dvQTczWHBEdg?oc=5"
+    },
+    {
+      "title": "광양시, ‘2026년 제2차 광양시 투자유치위원회’ 개최",
+      "source": "뉴스미터",
+      "ago": "2026.12.15",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2NXoyMHVNYmcyZjJ4TFl5T1FEcXAyQTdHRzBCZk1LOF9xWDhta0NGWk1laThrSEMtUlNfV3M1d3lrR01ablpUZ2hIWklLMGp4?oc=5"
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-18T01:12+09:00",
+  "newsUpdatedAt": "2026-12-18T06:35+09:00",
   "tradeStatus": "ok",
-  "lastAttemptAt": "2026-12-18T01:12+09:00",
-  "updatedAt": "2026-12-18T01:12+09:00"
+  "lastAttemptAt": "2026-12-18T06:35+09:00",
+  "updatedAt": "2026-12-18T06:35+09:00"
 }
