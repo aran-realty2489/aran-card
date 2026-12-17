@@ -88,15 +88,48 @@ var flip=$('flip'), front=$('front'), back=$('back');
 function sizeStage(){ back.style.height=front.offsetHeight+'px'; flip.style.minHeight=front.offsetHeight+'px'; }
 var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches, busy=false;
 function setFlip(on){
-  if(busy) return; busy=true;
-  front.style.visibility='visible'; back.style.visibility='visible';
-  if(on){ back.style.height='auto'; var h=Math.max(back.scrollHeight,front.offsetHeight); back.style.height=h+'px'; flip.style.minHeight=h+'px'; }
-  else sizeStage();
+  if(busy || on===flip.classList.contains('back')) return;
+  busy=true;
+
+  front.style.visibility='visible';
+  back.style.visibility='visible';
+
+  back.style.height='auto';
+  var h=Math.max(back.scrollHeight,front.offsetHeight);
+  back.style.height=h+'px';
+  flip.style.minHeight=h+'px';
+
+  var start=on?0:180;
+  var end=start+540;
+
+  flip.style.transition='none';
   flip.classList.toggle('back',on);
-  window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
-  if(!reduce && $('stageEl').animate){ $('stageEl').animate([{transform:'scale(1) translateY(0)'},{transform:'scale(1.05) translateY(-10px)',offset:.45},{transform:'scale(1) translateY(0)'}],{duration:900,easing:'ease-in-out'}); }
-  setTimeout(function(){ front.style.visibility=on?'hidden':'visible'; back.style.visibility=on?'visible':'hidden'; busy=false; }, reduce?0:900);
+
+  function done(){
+    front.style.visibility=on?'hidden':'visible';
+    back.style.visibility=on?'visible':'hidden';
+    if(!on) sizeStage();
+    busy=false;
+  }
+
+  if(reduce || !flip.animate){
+    done();
+    return;
+  }
+
+  var spin=flip.animate([
+    {transform:'rotateY('+start+'deg) rotateZ(0deg)'},
+    {transform:'rotateY('+(start+230)+'deg) rotateZ(-14deg) scale(1.08) translateY(-12px)',offset:0.43},
+    {transform:'rotateY('+end+'deg) rotateZ(0deg) scale(1)'}
+  ],{
+    duration:1450,
+    easing:'cubic-bezier(.4,.1,.25,1)'
+  });
+
+  spin.onfinish=done;
+  spin.oncancel=done;
 }
+
 document.querySelectorAll('[data-flip]').forEach(function(b){b.addEventListener('click',function(){setFlip(!flip.classList.contains('back'));});});
 $('tap').addEventListener('click',function(){setFlip(true)});
 $('tap').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();setFlip(true);}});
