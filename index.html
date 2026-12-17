@@ -34,6 +34,16 @@ footer{margin-top:20px;text-align:center;font-size:12px;color:var(--muted);line-
 @keyframes spinForward{0%{transform:rotateY(0deg) rotateZ(0deg) translateY(0px) scale(1)}45%{transform:rotateY(243deg) rotateZ(-12deg) translateY(-15px) scale(1.06)}100%{transform:rotateY(540deg) rotateZ(0deg) translateY(0px) scale(1)}}
 @keyframes spinBack{0%{transform:rotateY(180deg) rotateZ(0deg) translateY(0px) scale(1)}45%{transform:rotateY(423deg) rotateZ(12deg) translateY(-15px) scale(1.06)}100%{transform:rotateY(720deg) rotateZ(0deg) translateY(0px) scale(1)}}
 .statuslink{display:block;color:#aeb9ff;text-decoration:underline;margin-top:7px;font-size:12px}.front-in{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}.rule{width:100%}.live-main b{font-size:25px}.live-tick{height:auto;min-height:22px}.live-tick div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.flipbtn{flex-shrink:0}
+
+/* Independent 3D motion layer: no layout or data updates while spinning. */
+.stage{perspective:1000px;overflow:visible}
+.flip{transform:rotateY(0deg);transform-style:preserve-3d; -webkit-transform-style:preserve-3d;transition:none!important;overflow:visible}
+.flip.back{transform:rotateY(180deg)}
+.face{align-self:stretch;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.front{transform:rotateY(0deg) translateZ(2px)}
+.back-face{transform:rotateY(180deg) translateZ(2px)}
+.stage.spinning{position:relative;z-index:5}
+.live-tick{height:22px}
 </style>
 </head>
 <body>
@@ -96,17 +106,44 @@ var DEMO={date:'12월 17일',count30:2,count7:4,total30:32,highs:[{name:'예시�
 var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 var flip=$('flip'), front=$('front'), back=$('back'), busy=false;
-var tickerTimer;
+var tickerTimer, pendingData=null, angle=0;
 function setFlip(on){
- if(busy || on===flip.classList.contains('back')) return;
- busy=true; flip.classList.add('spinning');
- var done=false, timer;
- function finish(){if(done)return;done=true;clearTimeout(timer);flip.removeEventListener('animationend',finish);flip.classList.toggle('back',on);flip.style.animation='none';flip.classList.remove('spinning');front.inert=on;back.inert=!on;busy=false;}
- if(matchMedia('(prefers-reduced-motion:reduce)').matches){finish();return;}
- flip.style.animation='none';void flip.offsetWidth;
- flip.addEventListener('animationend',finish);
- flip.style.animation=(on?'spinForward':'spinBack')+' 1.5s cubic-bezier(.4,.1,.25,1) both';
- timer=setTimeout(finish,1700);
+  if(busy || on===flip.classList.contains('back')) return;
+  busy=true;
+  var stage=$('stageEl'), start=angle, end=start+540;
+  stage.style.height=stage.getBoundingClientRect().height+'px';
+  flip.style.height=flip.offsetHeight+'px';
+  stage.classList.add('spinning'); flip.classList.add('spinning');
+  var done=false, timer, animation;
+  function finish(){
+    if(done)return; done=true; clearTimeout(timer);
+    angle=end%360;
+    flip.classList.toggle('back',on);
+    flip.style.transform='rotateY('+angle+'deg)';
+    if(animation)animation.cancel();
+    flip.style.animation='none';
+    flip.classList.remove('spinning'); stage.classList.remove('spinning');
+    flip.style.height=''; stage.style.height='';
+    front.inert=on; back.inert=!on; busy=false;
+    if(pendingData){var d=pendingData;pendingData=null;render(d);}
+  }
+  // An explicit button press requests the full spin, including on devices
+  // whose system setting disables automatic decorative motion.
+  function pose(y,x,z,lift,scale){return 'translateY('+lift+'px) rotateY('+y+'deg) rotateX('+x+'deg) rotateZ('+z+'deg) scale('+scale+')';}
+  var frames=[
+    {transform:pose(start,0,0,0,1),offset:0},
+    {transform:pose(start+135,10,-8,-12,1.03),offset:.25},
+    {transform:pose(start+270,-12,10,-20,1.06),offset:.50},
+    {transform:pose(start+405,8,-6,-10,1.03),offset:.75},
+    {transform:pose(end,0,0,0,1),offset:1}
+  ];
+  if(typeof flip.animate==='function'){
+    animation=flip.animate(frames,{duration:1550,easing:'cubic-bezier(.35,.05,.25,1)',fill:'both'});
+    animation.onfinish=finish;
+  }else{
+    flip.style.animation=(on?'spinForward':'spinBack')+' 1.55s cubic-bezier(.35,.05,.25,1) both';
+  }
+  timer=setTimeout(finish,1850);
 }
 back.inert=true;
 document.querySelectorAll('[data-flip]').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();setFlip(!flip.classList.contains('back'));});});
@@ -114,22 +151,23 @@ $('tap').addEventListener('click',function(){setFlip(true)});
 $('tap').addEventListener('keydown',function(e){if(e.target===this&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setFlip(true);}});
 function safeUrl(u){try{var v=new URL(u);return ['https:','http:'].includes(v.protocol)?v.href:'#';}catch(e){return '#';}}
 function render(d){
+ if(busy){pendingData=d;return;}
  var hs=Array.isArray(d.highs)?d.highs:[], ns=Array.isArray(d.news)?d.news:[], ts=Array.isArray(d.trades)?d.trades:[];
  var valid=typeof d.total30==='number' && !!d.updatedAt && d.tradeStatus!=='missing_key' && (d.tradeStatus==='ok'||(d.tradeStatus==='error' && !!d.updatedAt));
  var stale=valid&&d.tradeStatus!=='ok';
  $('liveDate').textContent=valid?'광양 · '+(d.date||'')+' '+(d.updated||'')+(stale?' 마지막 성공':' 갱신'):'광양 아파트 실거래 · 수집 대기';
  $('liveCount').textContent=valid?d.total30+'건':'—';
- $('liveSub').textContent=valid?'최근 30일 거래 · 신고가 '+d.count30+'건'+(stale?' · 갱신 실패':''):'국토부 자료 아직 미수집 (0건 아님)';
+ $('liveSub').textContent=valid?'최근 30일 거래'+(stale?' · 갱신 실패':''):'국토부 자료 아직 미수집 (0건 아님)';
  $('chip').textContent=valid?'최근 30일 거래 '+d.total30+'건':'광양 실거래 확인';
  $('backDate').textContent=valid?(d.date||'')+' '+(d.updated||'')+(stale?' 마지막 성공':' 갱신'):'실거래 갱신 대기';
  $('marketSub').textContent=valid?'최근 30일 거래 '+d.total30+'건 · '+(stale?'마지막 정상 자료':'매일 오전 6시 갱신 시도'):'국토부 실거래 자료 · 수집 대기 중';
- var rows=hs.length?hs:ts.slice(0,3);
- document.querySelector('#deals').previousElementSibling.textContent=hs.length?'최근 신고가 (24개월 비교)':'최근 실거래';
- $('deals').innerHTML=valid?(rows.length?rows.map(function(h){return '<div class="deal"><span class="n">'+esc(h.name)+'</span><span class="p">'+esc(h.price)+'</span><span class="m">'+esc([h.area,h.floor,h.date].filter(Boolean).join(' · '))+'</span><span class="u">'+esc(h.up||'')+'</span></div>';}).join(''):'<p class="empty">조회된 최근 30일 거래가 없습니다.</p>'):'<p class="empty">국토부 자료 수집에 아직 성공하지 못했습니다. <a class="statuslink" href="https://rt.molit.go.kr/" target="_blank" rel="noopener">국토부 실거래가 직접 확인</a></p>';
+ var rows=ts.length?ts.slice(0,3):hs.slice(0,3);
+ document.querySelector('#deals').previousElementSibling.textContent='최근 실거래';
+ $('deals').innerHTML=valid?(rows.length?rows.map(function(h){return '<div class="deal"><span class="n">'+esc(h.name)+'</span><span class="p">'+esc(h.price)+'</span><span class="m">'+esc([h.area,h.floor,h.date].filter(Boolean).join(' · '))+'</span><span class="u">'+esc('')+'</span></div>';}).join(''):'<p class="empty">조회된 최근 30일 거래가 없습니다.</p>'):'<p class="empty">국토부 자료 수집에 아직 성공하지 못했습니다. <a class="statuslink" href="https://rt.molit.go.kr/" target="_blank" rel="noopener">국토부 실거래가 직접 확인</a></p>';
  $('news').innerHTML=ns.length?ns.slice(0,3).map(function(n){return '<a class="news" href="'+esc(safeUrl(n.url))+'" target="_blank" rel="noopener"><b>'+esc(n.title)+'</b><span>'+esc([n.source,n.ago].filter(Boolean).join(' · '))+'</span></a>';}).join(''):'<p class="empty">'+(d.newsStatus==='ok'?'조회된 뉴스 없음':'뉴스 갱신 대기 중')+'</p>';
  if(d.newsStatus==='error'&&ns.length) $('news').insertAdjacentHTML('afterbegin','<p class="empty">이전 뉴스 · 최신 갱신 실패</p>');
  clearInterval(tickerTimer);var t=$('liveTick');t.innerHTML='';
- if(valid)rows.forEach(function(h){var div=document.createElement('div');div.innerHTML='<em>'+(h.high||hs.length?'신고가':'실거래')+'</em>'+esc(h.name)+' '+esc(h.area||'')+' '+esc(h.price);t.appendChild(div);});
+ if(valid)rows.forEach(function(h){var div=document.createElement('div');div.innerHTML='<em>'+'실거래'+'</em>'+esc(h.name)+' '+esc(h.area||'')+' '+esc(h.price);t.appendChild(div);});
  var items=t.children,k=0;if(items.length){items[0].classList.add('on');if(items.length>1)tickerTimer=setInterval(function(){items[k].classList.remove('on');k=(k+1)%items.length;items[k].classList.add('on');},3200);}
 }
 function refresh(){fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw Error();return r.json();}).then(render).catch(function(){ $('liveSub').textContent='자료 연결 실패 · 재접속 시 확인'; });}
