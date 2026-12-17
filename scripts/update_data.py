@@ -9,7 +9,7 @@ from email.utils import parsedate_to_datetime
 
 KST = dt.timezone(dt.timedelta(hours=9))
 LAWD_CD = "46230"  # 전남 광양시
-TRADE_API = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade"
+TRADE_API = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"
 HISTORY_MONTHS = 24   # 신고가 비교에 쓰는 과거 기간
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data.json")
 
