@@ -1,0 +1,16 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>광양 아파트 실거래가 · 신고가</title>
+<link href="https://cdn.jsdelivr.net/gh/moonspam/NanumSquareRound@master/NanumSquareRound.css" rel="stylesheet">
+<style>*{box-sizing:border-box}body{margin:0;font-family:"NanumSquareRound",sans-serif;background:#eff6ff;color:#14213d}.wrap{max-width:760px;margin:auto}
+.hero{background:linear-gradient(135deg,#2563eb,#1e40af);color:#fff;padding:28px 22px}.hero img{width:92px;background:#fff;border-radius:14px;padding:6px}
+h1{font-size:34px;line-height:1.25;margin:18px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:rgba(255,255,255,.18);border-radius:16px;padding:15px}.stat b{font-size:25px}
+.pill{display:inline-block;background:#fff;color:#1d4ed8;border-radius:999px;padding:11px 17px;font-weight:900;text-decoration:none;margin:16px 6px 0 0}
+main{padding:18px}.item{background:#fff;border-radius:18px;padding:17px;margin:11px 0;box-shadow:0 6px 18px rgba(30,64,175,.08)}.price{float:right;font-size:21px;font-weight:900}.small{color:#64748b;margin-top:7px}
+</style></head><body><div class="wrap"><section class="hero"><img src="logo.png"><h1>광양 아파트<br>실거래가 · 신고가</h1>
+<div class="stats"><div class="stat">최근 거래<br><b id="count">-</b></div><div class="stat">지역<br><b>광양시</b></div><div class="stat">갱신<br><b>자동</b></div></div>
+<p>국토교통부 실거래가 공개자료</p><a class="pill" href="tel:01071755063">시세 상담 010-7175-5063</a><a class="pill" href="index.html">명함</a></section>
+<main><h2>최근 실거래</h2><div id="list">불러오는 중…</div></main></div>
+<script>const KEY="3d4e3f0bb88103c57ebbfc32487768bd40b623fb2a33dccc2d43300c7aed0847";const n=new Date(),ym=n.getFullYear()+String(n.getMonth()+1).padStart(2,'0');
+fetch(`https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev?serviceKey=${KEY}&LAWD_CD=46230&DEAL_YMD=${ym}&numOfRows=100&pageNo=1`).then(r=>r.text()).then(t=>{
+const d=new DOMParser().parseFromString(t,'text/xml'),items=[...d.querySelectorAll('item')].reverse();count.textContent=items.length+'건';
+list.innerHTML=items.length?items.map(i=>{const g=x=>i.querySelector(x)?.textContent?.trim()||'';return `<div class="item"><b>${g('aptNm')}</b><span class="price">${g('dealAmount').trim()}만원</span><div class="small">광양시 ${g('umdNm')} · ${g('excluUseAr')}㎡ · ${g('floor')}층 · ${g('dealYear')}.${g('dealMonth')}.${g('dealDay')}</div></div>`}).join(''):'실거래 자동 갱신 준비 중이에요.';
+}).catch(()=>list.textContent='실거래 자동 갱신 준비 중이에요.');</script></body></html>
