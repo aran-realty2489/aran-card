@@ -1,10 +1,21 @@
 {
-  "date": "12월 18일",
-  "updated": "06:35",
+  "date": "12월 19일",
+  "updated": "06:31",
   "count30": 22,
-  "count7": 18,
-  "total30": 112,
+  "count7": 19,
+  "total30": 114,
   "highs": [
+    {
+      "name": "남양파크",
+      "dong": "중동",
+      "area": "49.77㎡",
+      "floor": "9층",
+      "date": "12.18",
+      "price": "4,100만",
+      "pricen": 4100,
+      "high": true,
+      "up": "▲100만"
+    },
     {
       "name": "광양동문디이스트",
       "dong": "마동",
@@ -26,20 +37,53 @@
       "pricen": 42000,
       "high": true,
       "up": "▲100만"
-    },
-    {
-      "name": "광양한라비발디센트럴마크",
-      "dong": "황금동",
-      "area": "84.9863㎡",
-      "floor": "29층",
-      "date": "12.12",
-      "price": "3억",
-      "pricen": 30000,
-      "high": true,
-      "up": "▲600만"
     }
   ],
   "trades": [
+    {
+      "name": "광양센트럴자이",
+      "dong": "성황동",
+      "area": "74.97㎡",
+      "floor": "4층",
+      "date": "12.18",
+      "price": "3억",
+      "pricen": 30000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "이편한세상광양",
+      "dong": "중동",
+      "area": "84.97㎡",
+      "floor": "9층",
+      "date": "12.18",
+      "price": "2억 4,800만",
+      "pricen": 24800,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "성호2차(201~205동)",
+      "dong": "중동",
+      "area": "39.86㎡",
+      "floor": "3층",
+      "date": "12.18",
+      "price": "5,300만",
+      "pricen": 5300,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "남양파크",
+      "dong": "중동",
+      "area": "49.77㎡",
+      "floor": "9층",
+      "date": "12.18",
+      "price": "4,100만",
+      "pricen": 4100,
+      "high": true,
+      "up": "▲100만"
+    },
     {
       "name": "사랑",
       "dong": "금호동",
@@ -48,6 +92,17 @@
       "date": "12.17",
       "price": "9,000만",
       "pricen": 9000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "성호2차(201~205동)",
+      "dong": "중동",
+      "area": "39.86㎡",
+      "floor": "11층",
+      "date": "12.17",
+      "price": "4,700만",
+      "pricen": 4700,
       "high": false,
       "up": ""
     },
@@ -92,6 +147,17 @@
       "date": "12.16",
       "price": "1억 2,000만",
       "pricen": 12000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "성호2차(206~215동)",
+      "dong": "중동",
+      "area": "59.79㎡",
+      "floor": "10층",
+      "date": "12.16",
+      "price": "4,600만",
+      "pricen": 4600,
       "high": false,
       "up": ""
     },
@@ -228,6 +294,17 @@
       "up": ""
     },
     {
+      "name": "대림",
+      "dong": "광양읍 덕례리",
+      "area": "37.35㎡",
+      "floor": "2층",
+      "date": "12.12",
+      "price": "3,400만",
+      "pricen": 3400,
+      "high": false,
+      "up": ""
+    },
+    {
       "name": "주공",
       "dong": "광영동",
       "area": "39.69㎡",
@@ -290,17 +367,6 @@
       "date": "12.10",
       "price": "3,700만",
       "pricen": 3700,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "세미존서희스타힐스",
-      "dong": "광양읍 덕례리",
-      "area": "80.9458㎡",
-      "floor": "10층",
-      "date": "12.09",
-      "price": "2억 7,800만",
-      "pricen": 27800,
       "high": false,
       "up": ""
     },
@@ -976,6 +1042,17 @@
       "up": ""
     },
     {
+      "name": "현대고층",
+      "dong": "광영동",
+      "area": "84.96㎡",
+      "floor": "9층",
+      "date": "11.25",
+      "price": "1억 1,000만",
+      "pricen": 11000,
+      "high": true,
+      "up": "▲1,950만"
+    },
+    {
       "name": "금광",
       "dong": "중동",
       "area": "59.995㎡",
@@ -1216,61 +1293,6 @@
       "pricen": 9000,
       "high": false,
       "up": ""
-    },
-    {
-      "name": "광양송보파인빌6차",
-      "dong": "마동",
-      "area": "84.9476㎡",
-      "floor": "10층",
-      "date": "11.19",
-      "price": "1억 9,800만",
-      "pricen": 19800,
-      "high": true,
-      "up": "▲1,300만"
-    },
-    {
-      "name": "호반",
-      "dong": "중동",
-      "area": "80.779㎡",
-      "floor": "9층",
-      "date": "11.19",
-      "price": "1억 8,600만",
-      "pricen": 18600,
-      "high": true,
-      "up": "▲600만"
-    },
-    {
-      "name": "금광",
-      "dong": "중동",
-      "area": "59.995㎡",
-      "floor": "15층",
-      "date": "11.19",
-      "price": "8,000만",
-      "pricen": 8000,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "성호2차(201~205동)",
-      "dong": "중동",
-      "area": "59.79㎡",
-      "floor": "12층",
-      "date": "11.19",
-      "price": "5,000만",
-      "pricen": 5000,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "부영",
-      "dong": "광양읍 인서리",
-      "area": "53.73㎡",
-      "floor": "2층",
-      "date": "11.19",
-      "price": "3,900만",
-      "pricen": 3900,
-      "high": false,
-      "up": ""
     }
   ],
   "news": [
@@ -1279,6 +1301,12 @@
       "source": "핀포인트뉴스",
       "ago": "2026.12.17",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UengtVGVxZXRjcklYbjM4VFNGTGp1dk5ZLTFzQTdqX3NJLTNhXzd1TUpGVjVmRG9uQTE5QnVRN0pzRVd1amZxbnZSc05zTjVOQzBFZE95elZBN28tNjdDZzd4WF9lNWtHOElXNFA0aWlEX1nSAXdBVV95cUxOUEIybEVnUFozUG1SbXVsSlhrN1Z3ekJhYUR0VTlpeDJwTEFsV0lhcjJsTXRsZEoyRlpwZFpuNUNNRGhpbllkTzNqSVZHU1VQWDJ1bXFzVWg0Z256VlZibTR3dFFEa1NIa2xIRTg0STVQbFJWOE5qTQ?oc=5"
+    },
+    {
+      "title": "광양경자청, 내년 예산 587억 확정…올해보다 83억 증액",
+      "source": "뉴시스",
+      "ago": "2026.12.17",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZYnVjUTdhYVFpVkNVV2poZ0ZldVZYcThNVVdoZXFLSVBVT0ppRGp1ajZFNG9RSFlhc1d5dDFHdXd0WTQ3UzVEcU5SOWFLQWcwaG8wcDl2eUdFYXJMbWdza9IBeEFVX3lxTFA3eEpMbTBhRmV3MXhXVnQ4dDFpSDFfS0VMTmg1eWZyTVVyeVVla2M5V3NMdEE3NUkyV2dJWElDTDBHMzJKWnVIU180bmt5NEhXWVVlSVozMzFNaFcxYjFpUWppUFZ5TjhSVXpNeHYwWFcwWWtMQUM3Xw?oc=5"
     },
     {
       "title": "광양시, 투자유치 종합평가 '대상'…1조6646억 투자협약",
@@ -1291,17 +1319,11 @@
       "source": "NSP통신",
       "ago": "2026.12.17",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84R2JMVVBrd1NjYS12bHlrOU92TFlwUHFKQ3FkSnZCT2dUZUhvQVZSaUlCNnI0dkVmTVV5U28tNE5sWVduRlhhdDNvajdsYjNQYUROSXN3X2dvQTczWHBEdg?oc=5"
-    },
-    {
-      "title": "광양시, ‘2026년 제2차 광양시 투자유치위원회’ 개최",
-      "source": "뉴스미터",
-      "ago": "2026.12.15",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2NXoyMHVNYmcyZjJ4TFl5T1FEcXAyQTdHRzBCZk1LOF9xWDhta0NGWk1laThrSEMtUlNfV3M1d3lrR01ablpUZ2hIWklLMGp4?oc=5"
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-18T06:35+09:00",
+  "newsUpdatedAt": "2026-12-19T06:31+09:00",
   "tradeStatus": "ok",
-  "lastAttemptAt": "2026-12-18T06:35+09:00",
-  "updatedAt": "2026-12-18T06:35+09:00"
+  "lastAttemptAt": "2026-12-19T06:31+09:00",
+  "updatedAt": "2026-12-19T06:31+09:00"
 }
