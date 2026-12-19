@@ -1297,6 +1297,12 @@
   ],
   "news": [
     {
+      "title": "광양시, 투자유치 종합평가 ‘대상’…1조6646억원 협약",
+      "source": "광양뉴스",
+      "ago": "2026.12.18",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTTGdzdW9FZzlpaWR5OS1ZSWx6cHlpWF9INmhlU2tWdktyWDRpMW5fT295eHhVZ1AyVU5Ob2l1YmRzejAxZzVOTUxMY2NWVU9NbldfMk9RU09vTGhlc3NfSDFoRmFQZ2dO?oc=5"
+    },
+    {
       "title": "광양경자청, 2027년 예산 587억 원 확정",
       "source": "핀포인트뉴스",
       "ago": "2026.12.17",
@@ -1313,17 +1319,11 @@
       "source": "뉴스1",
       "ago": "2026.12.17",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNY01kWTFuZXhEb25YRWN3NkhqYmhkWklOUGxacGxfUk9LZjdEV3VYUUs1cGRDcTVqdmpDNnlJR2R5Tng5X080X2dhWXd5REVfUklvdXZnTmM0di1wRTE4?oc=5"
-    },
-    {
-      "title": "광양와우LH아파트, 홀몸 어르신 주거환경 개선 봉사",
-      "source": "NSP통신",
-      "ago": "2026.12.17",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84R2JMVVBrd1NjYS12bHlrOU92TFlwUHFKQ3FkSnZCT2dUZUhvQVZSaUlCNnI0dkVmTVV5U28tNE5sWVduRlhhdDNvajdsYjNQYUROSXN3X2dvQTczWHBEdg?oc=5"
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-19T06:31+09:00",
-  "tradeStatus": "ok",
-  "lastAttemptAt": "2026-12-19T06:31+09:00",
+  "newsUpdatedAt": "2026-12-20T06:27+09:00",
+  "tradeStatus": "error",
+  "lastAttemptAt": "2026-12-20T06:27+09:00",
   "updatedAt": "2026-12-19T06:31+09:00"
 }
