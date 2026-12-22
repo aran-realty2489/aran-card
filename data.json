@@ -1327,9 +1327,9 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XYk9IMnhzcW1McHU2SHMxcC0yZzZnOVRuc25uQ00yYXlaTmNNVnYySndFR0I1VDVPLXpSVW1id0wxQUpXMlR2RFBFQ2IzZE04QWJ0MjZ1MlN3N1VEY1lVZVlVT3hqYVdsdDVCc0xpYTlxX1ls?oc=5"
     }
   ],
-  "newsStatus": "ok",
+  "newsStatus": "error",
   "newsUpdatedAt": "2026-12-22T06:37+09:00",
   "tradeStatus": "error",
-  "lastAttemptAt": "2026-12-22T06:37+09:00",
+  "lastAttemptAt": "2026-12-23T06:32+09:00",
   "updatedAt": "2026-12-19T06:31+09:00"
 }
