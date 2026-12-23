@@ -1297,6 +1297,12 @@
   ],
   "news": [
     {
+      "title": "광양시 '투자유치 종합평가' 대상 수상…1조6646억 협약",
+      "source": "뉴시스",
+      "ago": "2026.12.17",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03d0ktcDR3U2pwcFRTS1ViYWV3YmdvZGU0RG94WG9NbUd6UmtiZldVY0hwZ1BZdjhmMV9PMEtnZGhXUkdNYTJySGstR0tsYkJlcmFHWUtBa0NWdU1HcG1pSdIBeEFVX3lxTE9xckd0RllueUpNbE1kVnJLeEYtUXlhZzNBbndaNXlNbU54UVI0SE8taVhSTTcyd2FleUFuVE5yd2xrX2JrdUk2QzROWWE0UWYyb29MQThVYUkzU3N5blZlZ2pyNENjZC1LLVBBZnNSTUJORDR4eXlhcw?oc=5"
+    },
+    {
       "title": "전남 동부권 광양 신축 아파트도 1순위 청약 0.19대 1",
       "source": "전남일보|진일보",
       "ago": "2026.12.13",
@@ -1319,17 +1325,11 @@
       "source": "NSP통신",
       "ago": "2026.12.10",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yOWdtTkFyem03Q1Q4eDJoTVNxSG5mY1g5U0JjckNwMmxJRlg2Wksxa1RPOU9IRGdCcHlYNDUwbFhaWEFlMmlRb2pkU0V3Zl9IY3k0d1RJOXdjd2cxdWgyaw?oc=5"
-    },
-    {
-      "title": "광양시, 무허가·미승인 주거용 건축물 합법화 기회 제공",
-      "source": "파이낸셜포스트",
-      "ago": "2026.12.10",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XYk9IMnhzcW1McHU2SHMxcC0yZzZnOVRuc25uQ00yYXlaTmNNVnYySndFR0I1VDVPLXpSVW1id0wxQUpXMlR2RFBFQ2IzZE04QWJ0MjZ1MlN3N1VEY1lVZVlVT3hqYVdsdDVCc0xpYTlxX1ls?oc=5"
     }
   ],
-  "newsStatus": "error",
-  "newsUpdatedAt": "2026-12-22T06:37+09:00",
+  "newsStatus": "ok",
+  "newsUpdatedAt": "2026-12-24T06:34+09:00",
   "tradeStatus": "error",
-  "lastAttemptAt": "2026-12-23T06:32+09:00",
+  "lastAttemptAt": "2026-12-24T06:34+09:00",
   "updatedAt": "2026-12-19T06:31+09:00"
 }
