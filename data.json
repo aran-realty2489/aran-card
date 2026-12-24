@@ -1,45 +1,243 @@
 {
-  "date": "12월 19일",
-  "updated": "06:31",
+  "date": "12월 25일",
+  "updated": "06:33",
   "count30": 22,
-  "count7": 19,
-  "total30": 114,
+  "count7": 17,
+  "total30": 115,
   "highs": [
     {
-      "name": "남양파크",
-      "dong": "중동",
-      "area": "49.77㎡",
-      "floor": "9층",
-      "date": "12.18",
-      "price": "4,100만",
-      "pricen": 4100,
+      "name": "광양중마우림필유",
+      "dong": "마동",
+      "area": "84.981㎡",
+      "floor": "20층",
+      "date": "12.23",
+      "price": "2억 2,700만",
+      "pricen": 22700,
       "high": true,
-      "up": "▲100만"
+      "up": "▲1,700만"
+    },
+    {
+      "name": "광양송보파인빌5차",
+      "dong": "마동",
+      "area": "84.9476㎡",
+      "floor": "21층",
+      "date": "12.23",
+      "price": "1억 8,500만",
+      "pricen": 18500,
+      "high": true,
+      "up": "▲1,500만"
+    },
+    {
+      "name": "수하임1차",
+      "dong": "중동",
+      "area": "59.5627㎡",
+      "floor": "16층",
+      "date": "12.23",
+      "price": "1억 4,000만",
+      "pricen": 14000,
+      "high": true,
+      "up": "▲500만"
+    }
+  ],
+  "trades": [
+    {
+      "name": "광양푸르지오더퍼스트",
+      "dong": "성황동",
+      "area": "84.9597㎡",
+      "floor": "22층",
+      "date": "12.23",
+      "price": "3억 8,500만",
+      "pricen": 38500,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양중마우림필유",
+      "dong": "마동",
+      "area": "84.981㎡",
+      "floor": "20층",
+      "date": "12.23",
+      "price": "2억 2,700만",
+      "pricen": 22700,
+      "high": true,
+      "up": "▲1,700만"
+    },
+    {
+      "name": "광양송보파인빌5차",
+      "dong": "마동",
+      "area": "84.9476㎡",
+      "floor": "21층",
+      "date": "12.23",
+      "price": "1억 8,500만",
+      "pricen": 18500,
+      "high": true,
+      "up": "▲1,500만"
+    },
+    {
+      "name": "수하임1차",
+      "dong": "중동",
+      "area": "59.5627㎡",
+      "floor": "16층",
+      "date": "12.23",
+      "price": "1억 4,000만",
+      "pricen": 14000,
+      "high": true,
+      "up": "▲500만"
+    },
+    {
+      "name": "현대고층",
+      "dong": "광영동",
+      "area": "84.96㎡",
+      "floor": "4층",
+      "date": "12.23",
+      "price": "7,300만",
+      "pricen": 7300,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "사랑",
+      "dong": "금호동",
+      "area": "71.51㎡",
+      "floor": "5층",
+      "date": "12.23",
+      "price": "5,500만",
+      "pricen": 5500,
+      "high": true,
+      "up": "▲1,400만"
+    },
+    {
+      "name": "성호2차(206~215동)",
+      "dong": "중동",
+      "area": "59.79㎡",
+      "floor": "7층",
+      "date": "12.23",
+      "price": "5,200만",
+      "pricen": 5200,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양푸르지오더퍼스트",
+      "dong": "성황동",
+      "area": "59.9889㎡",
+      "floor": "19층",
+      "date": "12.22",
+      "price": "2억 3,000만",
+      "pricen": 23000,
+      "high": false,
+      "up": ""
     },
     {
       "name": "광양동문디이스트",
       "dong": "마동",
-      "area": "84.9081㎡",
-      "floor": "14층",
-      "date": "12.16",
-      "price": "2억 8,550만",
-      "pricen": 28550,
-      "high": true,
-      "up": "▲250만"
+      "area": "84.9681㎡",
+      "floor": "20층",
+      "date": "12.21",
+      "price": "2억 9,500만",
+      "pricen": 29500,
+      "high": false,
+      "up": ""
     },
     {
-      "name": "광양센트럴자이",
-      "dong": "성황동",
-      "area": "84.9986㎡",
+      "name": "금광블루빌",
+      "dong": "마동",
+      "area": "84.91㎡",
+      "floor": "1층",
+      "date": "12.21",
+      "price": "1억 1,000만",
+      "pricen": 11000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "성호2차(201~205동)",
+      "dong": "중동",
+      "area": "59.79㎡",
+      "floor": "21층",
+      "date": "12.21",
+      "price": "6,560만",
+      "pricen": 6560,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "성호2차(206~215동)",
+      "dong": "중동",
+      "area": "59.79㎡",
+      "floor": "21층",
+      "date": "12.21",
+      "price": "5,000만",
+      "pricen": 5000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "대림",
+      "dong": "광양읍 덕례리",
+      "area": "37.35㎡",
+      "floor": "1층",
+      "date": "12.21",
+      "price": "3,200만",
+      "pricen": 3200,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "장미아파트(20동~26동)",
+      "dong": "금호동",
+      "area": "52.19㎡",
+      "floor": "2층",
+      "date": "12.21",
+      "price": "2,600만",
+      "pricen": 2600,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양푸르지오더센트럴",
+      "dong": "황금동",
+      "area": "117.157㎡",
       "floor": "9층",
-      "date": "12.12",
-      "price": "4억 2,000만",
-      "pricen": 42000,
+      "date": "12.19",
+      "price": "4억 500만",
+      "pricen": 40500,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양스위트엠르네상스아파트",
+      "dong": "마동",
+      "area": "78.9437㎡",
+      "floor": "11층",
+      "date": "12.19",
+      "price": "2억 4,000만",
+      "pricen": 24000,
       "high": true,
-      "up": "▲100만"
-    }
-  ],
-  "trades": [
+      "up": "▲200만"
+    },
+    {
+      "name": "광양중마우림필유",
+      "dong": "마동",
+      "area": "84.981㎡",
+      "floor": "1층",
+      "date": "12.19",
+      "price": "1억 6,300만",
+      "pricen": 16300,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양푸르지오센터파크",
+      "dong": "광양읍 용강리",
+      "area": "84.9834㎡",
+      "floor": "3층",
+      "date": "12.18",
+      "price": "3억 6,300만",
+      "pricen": 36300,
+      "high": false,
+      "up": ""
+    },
     {
       "name": "광양센트럴자이",
       "dong": "성황동",
@@ -59,6 +257,28 @@
       "date": "12.18",
       "price": "2억 4,800만",
       "pricen": 24800,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "신원아르시스",
+      "dong": "마동",
+      "area": "84.9649㎡",
+      "floor": "12층",
+      "date": "12.18",
+      "price": "1억 3,400만",
+      "pricen": 13400,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "사랑",
+      "dong": "금호동",
+      "area": "81.945㎡",
+      "floor": "8층",
+      "date": "12.18",
+      "price": "7,200만",
+      "pricen": 7200,
       "high": false,
       "up": ""
     },
@@ -85,6 +305,17 @@
       "up": "▲100만"
     },
     {
+      "name": "덕진광양의봄",
+      "dong": "광양읍 구산리",
+      "area": "59.9576㎡",
+      "floor": "16층",
+      "date": "12.17",
+      "price": "1억 6,000만",
+      "pricen": 16000,
+      "high": true,
+      "up": "▲350만"
+    },
+    {
       "name": "사랑",
       "dong": "금호동",
       "area": "83.205㎡",
@@ -103,6 +334,17 @@
       "date": "12.17",
       "price": "4,700만",
       "pricen": 4700,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "주공칠성3",
+      "dong": "광양읍 칠성리",
+      "area": "51.02㎡",
+      "floor": "3층",
+      "date": "12.17",
+      "price": "3,500만",
+      "pricen": 3500,
       "high": false,
       "up": ""
     },
@@ -158,6 +400,17 @@
       "date": "12.16",
       "price": "4,600만",
       "pricen": 4600,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "상아",
+      "dong": "광영동",
+      "area": "42.63㎡",
+      "floor": "14층",
+      "date": "12.16",
+      "price": "2,070만",
+      "pricen": 2070,
       "high": false,
       "up": ""
     },
@@ -246,6 +499,17 @@
       "date": "12.14",
       "price": "4,000만",
       "pricen": 4000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "성호2차(201~205동)",
+      "dong": "중동",
+      "area": "59.79㎡",
+      "floor": "1층",
+      "date": "12.13",
+      "price": "6,800만",
+      "pricen": 6800,
       "high": false,
       "up": ""
     },
@@ -371,6 +635,17 @@
       "up": ""
     },
     {
+      "name": "세미존서희스타힐스",
+      "dong": "광양읍 덕례리",
+      "area": "80.9458㎡",
+      "floor": "10층",
+      "date": "12.09",
+      "price": "2억 7,800만",
+      "pricen": 27800,
+      "high": false,
+      "up": ""
+    },
+    {
       "name": "흥한에르가",
       "dong": "광양읍 덕례리",
       "area": "59.97㎡",
@@ -378,6 +653,17 @@
       "date": "12.09",
       "price": "1억 4,700만",
       "pricen": 14700,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "수하임1차",
+      "dong": "중동",
+      "area": "59.5627㎡",
+      "floor": "12층",
+      "date": "12.09",
+      "price": "1억 3,500만",
+      "pricen": 13500,
       "high": false,
       "up": ""
     },
@@ -910,6 +1196,17 @@
       "up": ""
     },
     {
+      "name": "광양송보파인빌7차",
+      "dong": "광양읍 용강리",
+      "area": "74.1899㎡",
+      "floor": "2층",
+      "date": "11.27",
+      "price": "1억 3,300만",
+      "pricen": 13300,
+      "high": true,
+      "up": "▲300만"
+    },
+    {
       "name": "태영",
       "dong": "중동",
       "area": "59.96㎡",
@@ -1007,295 +1304,15 @@
       "pricen": 5470,
       "high": false,
       "up": ""
-    },
-    {
-      "name": "광양센트럴자이",
-      "dong": "성황동",
-      "area": "84.9986㎡",
-      "floor": "6층",
-      "date": "11.25",
-      "price": "3억 8,800만",
-      "pricen": 38800,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "광양써니밸리",
-      "dong": "중동",
-      "area": "84.8916㎡",
-      "floor": "12층",
-      "date": "11.25",
-      "price": "1억 5,900만",
-      "pricen": 15900,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "무등파크",
-      "dong": "중동",
-      "area": "143.1㎡",
-      "floor": "17층",
-      "date": "11.25",
-      "price": "1억 4,700만",
-      "pricen": 14700,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "현대고층",
-      "dong": "광영동",
-      "area": "84.96㎡",
-      "floor": "9층",
-      "date": "11.25",
-      "price": "1억 1,000만",
-      "pricen": 11000,
-      "high": true,
-      "up": "▲1,950만"
-    },
-    {
-      "name": "금광",
-      "dong": "중동",
-      "area": "59.995㎡",
-      "floor": "11층",
-      "date": "11.25",
-      "price": "8,100만",
-      "pricen": 8100,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "성호2차(206~215동)",
-      "dong": "중동",
-      "area": "59.79㎡",
-      "floor": "18층",
-      "date": "11.25",
-      "price": "5,800만",
-      "pricen": 5800,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "선우",
-      "dong": "중동",
-      "area": "49.68㎡",
-      "floor": "4층",
-      "date": "11.25",
-      "price": "4,000만",
-      "pricen": 4000,
-      "high": true,
-      "up": "▲1,100만"
-    },
-    {
-      "name": "금광",
-      "dong": "중동",
-      "area": "59.995㎡",
-      "floor": "23층",
-      "date": "11.24",
-      "price": "9,900만",
-      "pricen": 9900,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "성호2차(206~215동)",
-      "dong": "중동",
-      "area": "59.79㎡",
-      "floor": "20층",
-      "date": "11.24",
-      "price": "6,400만",
-      "pricen": 6400,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "광양동문디이스트",
-      "dong": "마동",
-      "area": "84.9681㎡",
-      "floor": "7층",
-      "date": "11.23",
-      "price": "2억 8,000만",
-      "pricen": 28000,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "호반",
-      "dong": "중동",
-      "area": "80.779㎡",
-      "floor": "8층",
-      "date": "11.23",
-      "price": "1억 5,100만",
-      "pricen": 15100,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "광양송보파인빌7차",
-      "dong": "광양읍 용강리",
-      "area": "74.1899㎡",
-      "floor": "13층",
-      "date": "11.23",
-      "price": "1억 3,000만",
-      "pricen": 13000,
-      "high": true,
-      "up": "▲500만"
-    },
-    {
-      "name": "성호2차(201~205동)",
-      "dong": "중동",
-      "area": "39.86㎡",
-      "floor": "12층",
-      "date": "11.23",
-      "price": "4,700만",
-      "pricen": 4700,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "로데오맨션",
-      "dong": "광영동",
-      "area": "49.53㎡",
-      "floor": "2층",
-      "date": "11.23",
-      "price": "1,300만",
-      "pricen": 1300,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "무등파크",
-      "dong": "중동",
-      "area": "59.97㎡",
-      "floor": "10층",
-      "date": "11.22",
-      "price": "6,500만",
-      "pricen": 6500,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "목성주공",
-      "dong": "광양읍 목성리",
-      "area": "39.72㎡",
-      "floor": "4층",
-      "date": "11.22",
-      "price": "2,500만",
-      "pricen": 2500,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "광양푸르지오더퍼스트",
-      "dong": "성황동",
-      "area": "74.9338㎡",
-      "floor": "5층",
-      "date": "11.21",
-      "price": "2억 8,900만",
-      "pricen": 28900,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "e-편한세상",
-      "dong": "광양읍 구산리",
-      "area": "84.896㎡",
-      "floor": "14층",
-      "date": "11.21",
-      "price": "2억 6,400만",
-      "pricen": 26400,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "광양푸르지오더퍼스트",
-      "dong": "성황동",
-      "area": "59.9934㎡",
-      "floor": "7층",
-      "date": "11.21",
-      "price": "2억 6,400만",
-      "pricen": 26400,
-      "high": true,
-      "up": "▲400만"
-    },
-    {
-      "name": "남해오네뜨",
-      "dong": "광양읍 용강리",
-      "area": "84.922㎡",
-      "floor": "17층",
-      "date": "11.21",
-      "price": "1억 6,500만",
-      "pricen": 16500,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "오성맨션",
-      "dong": "광양읍 덕례리",
-      "area": "118.22㎡",
-      "floor": "14층",
-      "date": "11.21",
-      "price": "1억 3,300만",
-      "pricen": 13300,
-      "high": true,
-      "up": "▲1,300만"
-    },
-    {
-      "name": "대림",
-      "dong": "광양읍 덕례리",
-      "area": "60㎡",
-      "floor": "4층",
-      "date": "11.21",
-      "price": "9,000만",
-      "pricen": 9000,
-      "high": true,
-      "up": "▲500만"
-    },
-    {
-      "name": "성호2차(201~205동)",
-      "dong": "중동",
-      "area": "59.79㎡",
-      "floor": "11층",
-      "date": "11.21",
-      "price": "5,850만",
-      "pricen": 5850,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "세미존서희스타힐스",
-      "dong": "광양읍 덕례리",
-      "area": "74.8999㎡",
-      "floor": "12층",
-      "date": "11.20",
-      "price": "3억 2,000만",
-      "pricen": 32000,
-      "high": true,
-      "up": "▲3,000만"
-    },
-    {
-      "name": "광양푸르지오더퍼스트",
-      "dong": "성황동",
-      "area": "59.9889㎡",
-      "floor": "1층",
-      "date": "11.20",
-      "price": "2억 3,000만",
-      "pricen": 23000,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "창덕에버빌2단지",
-      "dong": "광양읍 용강리",
-      "area": "84.76㎡",
-      "floor": "7층",
-      "date": "11.20",
-      "price": "9,000만",
-      "pricen": 9000,
-      "high": false,
-      "up": ""
     }
   ],
   "news": [
+    {
+      "title": "광양경자청, 내년 예산 587억 확정…올해보다 83억 증액",
+      "source": "뉴시스",
+      "ago": "2026.12.17",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZYnVjUTdhYVFpVkNVV2poZ0ZldVZYcThNVVdoZXFLSVBVT0ppRGp1ajZFNG9RSFlhc1d5dDFHdXd0WTQ3UzVEcU5SOWFLQWcwaG8wcDl2eUdFYXJMbWdza9IBeEFVX3lxTFA3eEpMbTBhRmV3MXhXVnQ4dDFpSDFfS0VMTmg1eWZyTVVyeVVla2M5V3NMdEE3NUkyV2dJWElDTDBHMzJKWnVIU180bmt5NEhXWVVlSVozMzFNaFcxYjFpUWppUFZ5TjhSVXpNeHYwWFcwWWtMQUM3Xw?oc=5"
+    },
     {
       "title": "광양시 '투자유치 종합평가' 대상 수상…1조6646억 협약",
       "source": "뉴시스",
@@ -1319,17 +1336,11 @@
       "source": "센트럴경제",
       "ago": "2026.12.11",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxWW1ORi1DRnVNaldMZHczWkNubzgyN3A0M3JtUFlEY1hkUjRNQUJkMzdzWU1XUEltRW5pa1pPRkVZWFhrVFpOWV9LdHkyRU8za0RXd3I1d3EwWU5LdVRPbk1oSWtqZ9IBakFVX3lxTFBxay1tanJ0ZnZIMkwxS1lmanFFcXpfR21mWHFhWG1RWlhCN3JmMlMtdkNwSTZoVUNqY0hieDlFejFRSDl0LWJhVEFUemVLelB4TkpnR2g2M0ZKcGhRWnFMNUhZeG9fTGhWX1E?oc=5"
-    },
-    {
-      "title": "한국공인중개사협회 광양시지회 정기총회…지역 부동산 발전 모색",
-      "source": "NSP통신",
-      "ago": "2026.12.10",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yOWdtTkFyem03Q1Q4eDJoTVNxSG5mY1g5U0JjckNwMmxJRlg2Wksxa1RPOU9IRGdCcHlYNDUwbFhaWEFlMmlRb2pkU0V3Zl9IY3k0d1RJOXdjd2cxdWgyaw?oc=5"
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-24T06:34+09:00",
-  "tradeStatus": "error",
-  "lastAttemptAt": "2026-12-24T06:34+09:00",
-  "updatedAt": "2026-12-19T06:31+09:00"
+  "newsUpdatedAt": "2026-12-25T06:33+09:00",
+  "tradeStatus": "ok",
+  "lastAttemptAt": "2026-12-25T06:33+09:00",
+  "updatedAt": "2026-12-25T06:33+09:00"
 }
