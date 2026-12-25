@@ -1,9 +1,9 @@
 {
-  "date": "12월 25일",
-  "updated": "06:33",
-  "count30": 22,
-  "count7": 17,
-  "total30": 115,
+  "date": "12월 26일",
+  "updated": "06:34",
+  "count30": 21,
+  "count7": 14,
+  "total30": 109,
   "highs": [
     {
       "name": "광양중마우림필유",
@@ -1238,81 +1238,9 @@
       "pricen": 2900,
       "high": false,
       "up": ""
-    },
-    {
-      "name": "광양푸르지오더퍼스트",
-      "dong": "성황동",
-      "area": "84.9856㎡",
-      "floor": "19층",
-      "date": "11.26",
-      "price": "3억 6,950만",
-      "pricen": 36950,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "광양스위트엠르네상스아파트",
-      "dong": "마동",
-      "area": "60.8612㎡",
-      "floor": "16층",
-      "date": "11.26",
-      "price": "1억 7,300만",
-      "pricen": 17300,
-      "high": true,
-      "up": "▲800만"
-    },
-    {
-      "name": "신원아르시스",
-      "dong": "마동",
-      "area": "84.744㎡",
-      "floor": "11층",
-      "date": "11.26",
-      "price": "1억 4,500만",
-      "pricen": 14500,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "초원",
-      "dong": "금호동",
-      "area": "84.33㎡",
-      "floor": "2층",
-      "date": "11.26",
-      "price": "8,000만",
-      "pricen": 8000,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "성호2차(206~215동)",
-      "dong": "중동",
-      "area": "59.79㎡",
-      "floor": "19층",
-      "date": "11.26",
-      "price": "6,050만",
-      "pricen": 6050,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "성호2차(206~215동)",
-      "dong": "중동",
-      "area": "59.79㎡",
-      "floor": "3층",
-      "date": "11.26",
-      "price": "5,470만",
-      "pricen": 5470,
-      "high": false,
-      "up": ""
     }
   ],
   "news": [
-    {
-      "title": "광양경자청, 내년 예산 587억 확정…올해보다 83억 증액",
-      "source": "뉴시스",
-      "ago": "2026.12.17",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZYnVjUTdhYVFpVkNVV2poZ0ZldVZYcThNVVdoZXFLSVBVT0ppRGp1ajZFNG9RSFlhc1d5dDFHdXd0WTQ3UzVEcU5SOWFLQWcwaG8wcDl2eUdFYXJMbWdza9IBeEFVX3lxTFA3eEpMbTBhRmV3MXhXVnQ4dDFpSDFfS0VMTmg1eWZyTVVyeVVla2M5V3NMdEE3NUkyV2dJWElDTDBHMzJKWnVIU180bmt5NEhXWVVlSVozMzFNaFcxYjFpUWppUFZ5TjhSVXpNeHYwWFcwWWtMQUM3Xw?oc=5"
-    },
     {
       "title": "광양시 '투자유치 종합평가' 대상 수상…1조6646억 협약",
       "source": "뉴시스",
@@ -1330,17 +1258,11 @@
       "source": "남도일보",
       "ago": "2026.12.12",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtU1pmQWR2N0s0UjNRMG9SRXlxSnhzZUVmek9LYnpIOUJOR0pVblV6enJDbnhVQllqVS0wak1mSkE3NlBQcUlhbG5lVG9YRzhwckgxZmIyb0xEbjVPWFJubGZOOWcyeHhOOWxvZ9IBcEFVX3lxTE9lR3pJUHYwYVJZVExjbUh5WEhhYnp1NW9WZzFTb2VDdnl3SmRaQnhJMUQ4a0pRblhmNmFLY1J4c0hYNHVYdDNMTVZ3di1aSzc0QlN1NVFzQzdsNVVnQ19uQUdMeXBfUXRsMHJreU03LWM?oc=5"
-    },
-    {
-      "title": "광양경자청, 진입도로 국비 148억 확보...여수 경도 개발 ‘속도’",
-      "source": "센트럴경제",
-      "ago": "2026.12.11",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxWW1ORi1DRnVNaldMZHczWkNubzgyN3A0M3JtUFlEY1hkUjRNQUJkMzdzWU1XUEltRW5pa1pPRkVZWFhrVFpOWV9LdHkyRU8za0RXd3I1d3EwWU5LdVRPbk1oSWtqZ9IBakFVX3lxTFBxay1tanJ0ZnZIMkwxS1lmanFFcXpfR21mWHFhWG1RWlhCN3JmMlMtdkNwSTZoVUNqY0hieDlFejFRSDl0LWJhVEFUemVLelB4TkpnR2g2M0ZKcGhRWnFMNUhZeG9fTGhWX1E?oc=5"
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-25T06:33+09:00",
+  "newsUpdatedAt": "2026-12-26T06:34+09:00",
   "tradeStatus": "ok",
-  "lastAttemptAt": "2026-12-25T06:33+09:00",
-  "updatedAt": "2026-12-25T06:33+09:00"
+  "lastAttemptAt": "2026-12-26T06:34+09:00",
+  "updatedAt": "2026-12-26T06:34+09:00"
 }
