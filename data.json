@@ -1,9 +1,9 @@
 {
-  "date": "12월 26일",
-  "updated": "06:34",
-  "count30": 21,
+  "date": "12월 27일",
+  "updated": "06:29",
+  "count30": 20,
   "count7": 14,
-  "total30": 109,
+  "total30": 103,
   "highs": [
     {
       "name": "광양중마우림필유",
@@ -1172,72 +1172,6 @@
       "pricen": 20800,
       "high": false,
       "up": ""
-    },
-    {
-      "name": "광양스위트엠르네상스아파트",
-      "dong": "마동",
-      "area": "78.4924㎡",
-      "floor": "7층",
-      "date": "11.27",
-      "price": "2억 4,000만",
-      "pricen": 24000,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "송보파인빌뷰1단지",
-      "dong": "마동",
-      "area": "84.6521㎡",
-      "floor": "9층",
-      "date": "11.27",
-      "price": "1억 5,500만",
-      "pricen": 15500,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "광양송보파인빌7차",
-      "dong": "광양읍 용강리",
-      "area": "74.1899㎡",
-      "floor": "2층",
-      "date": "11.27",
-      "price": "1억 3,300만",
-      "pricen": 13300,
-      "high": true,
-      "up": "▲300만"
-    },
-    {
-      "name": "태영",
-      "dong": "중동",
-      "area": "59.96㎡",
-      "floor": "6층",
-      "date": "11.27",
-      "price": "1억",
-      "pricen": 10000,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "성호2차(201~205동)",
-      "dong": "중동",
-      "area": "59.79㎡",
-      "floor": "17층",
-      "date": "11.27",
-      "price": "6,100만",
-      "pricen": 6100,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "장미아파트(20동~26동)",
-      "dong": "금호동",
-      "area": "52.19㎡",
-      "floor": "1층",
-      "date": "11.27",
-      "price": "2,900만",
-      "pricen": 2900,
-      "high": false,
-      "up": ""
     }
   ],
   "news": [
@@ -1252,17 +1186,11 @@
       "source": "전남일보|진일보",
       "ago": "2026.12.13",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlSzBlZl9PUC0wSFE0THAzWnlBNmN0WS1jNGpBQ2FTWDlRLU1reFZqcy1IczJpWmVfY0hzb3JUNVlKWDZWamVkZEF1d1hsWDNMU3dGZ3ZfQnE5VzRuenRMWmY2YXZmNUM4TXJzMHd6SQ?oc=5"
-    },
-    {
-      "title": "부동산 투기 의혹 광양시 공무원 부부 ‘혐의없음’ 처분",
-      "source": "남도일보",
-      "ago": "2026.12.12",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtU1pmQWR2N0s0UjNRMG9SRXlxSnhzZUVmek9LYnpIOUJOR0pVblV6enJDbnhVQllqVS0wak1mSkE3NlBQcUlhbG5lVG9YRzhwckgxZmIyb0xEbjVPWFJubGZOOWcyeHhOOWxvZ9IBcEFVX3lxTE9lR3pJUHYwYVJZVExjbUh5WEhhYnp1NW9WZzFTb2VDdnl3SmRaQnhJMUQ4a0pRblhmNmFLY1J4c0hYNHVYdDNMTVZ3di1aSzc0QlN1NVFzQzdsNVVnQ19uQUdMeXBfUXRsMHJreU03LWM?oc=5"
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-26T06:34+09:00",
+  "newsUpdatedAt": "2026-12-27T06:29+09:00",
   "tradeStatus": "ok",
-  "lastAttemptAt": "2026-12-26T06:34+09:00",
-  "updatedAt": "2026-12-26T06:34+09:00"
+  "lastAttemptAt": "2026-12-27T06:29+09:00",
+  "updatedAt": "2026-12-27T06:29+09:00"
 }
