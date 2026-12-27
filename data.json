@@ -1,9 +1,9 @@
 {
-  "date": "12월 27일",
+  "date": "12월 28일",
   "updated": "06:29",
   "count30": 20,
-  "count7": 14,
-  "total30": 103,
+  "count7": 8,
+  "total30": 102,
   "highs": [
     {
       "name": "광양중마우림필유",
@@ -1161,36 +1161,19 @@
       "pricen": 16000,
       "high": false,
       "up": ""
-    },
-    {
-      "name": "중마노르웨이숲",
-      "dong": "마동",
-      "area": "84.9211㎡",
-      "floor": "13층",
-      "date": "11.28",
-      "price": "2억 800만",
-      "pricen": 20800,
-      "high": false,
-      "up": ""
     }
   ],
   "news": [
     {
-      "title": "광양시 '투자유치 종합평가' 대상 수상…1조6646억 협약",
-      "source": "뉴시스",
+      "title": "광양시, 투자유치 종합평가 '대상'…1조6646억 투자협약",
+      "source": "뉴스1",
       "ago": "2026.12.17",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03d0ktcDR3U2pwcFRTS1ViYWV3YmdvZGU0RG94WG9NbUd6UmtiZldVY0hwZ1BZdjhmMV9PMEtnZGhXUkdNYTJySGstR0tsYkJlcmFHWUtBa0NWdU1HcG1pSdIBeEFVX3lxTE9xckd0RllueUpNbE1kVnJLeEYtUXlhZzNBbndaNXlNbU54UVI0SE8taVhSTTcyd2FleUFuVE5yd2xrX2JrdUk2QzROWWE0UWYyb29MQThVYUkzU3N5blZlZ2pyNENjZC1LLVBBZnNSTUJORDR4eXlhcw?oc=5"
-    },
-    {
-      "title": "전남 동부권 광양 신축 아파트도 1순위 청약 0.19대 1",
-      "source": "전남일보|진일보",
-      "ago": "2026.12.13",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlSzBlZl9PUC0wSFE0THAzWnlBNmN0WS1jNGpBQ2FTWDlRLU1reFZqcy1IczJpWmVfY0hzb3JUNVlKWDZWamVkZEF1d1hsWDNMU3dGZ3ZfQnE5VzRuenRMWmY2YXZmNUM4TXJzMHd6SQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNY01kWTFuZXhEb25YRWN3NkhqYmhkWklOUGxacGxfUk9LZjdEV3VYUUs1cGRDcTVqdmpDNnlJR2R5Tng5X080X2dhWXd5REVfUklvdXZnTmM0di1wRTE4?oc=5"
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-27T06:29+09:00",
+  "newsUpdatedAt": "2026-12-28T06:29+09:00",
   "tradeStatus": "ok",
-  "lastAttemptAt": "2026-12-27T06:29+09:00",
-  "updatedAt": "2026-12-27T06:29+09:00"
+  "lastAttemptAt": "2026-12-28T06:29+09:00",
+  "updatedAt": "2026-12-28T06:29+09:00"
 }
