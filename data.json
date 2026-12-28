@@ -1,10 +1,32 @@
 {
-  "date": "12월 28일",
-  "updated": "06:29",
-  "count30": 20,
-  "count7": 8,
-  "total30": 102,
+  "date": "12월 29일",
+  "updated": "06:36",
+  "count30": 22,
+  "count7": 15,
+  "total30": 110,
   "highs": [
+    {
+      "name": "덕례오성",
+      "dong": "광양읍 덕례리",
+      "area": "57.12㎡",
+      "floor": "3층",
+      "date": "12.26",
+      "price": "4,700만",
+      "pricen": 4700,
+      "high": true,
+      "up": "▲100만"
+    },
+    {
+      "name": "광양송보파인빌7차",
+      "dong": "광양읍 용강리",
+      "area": "74.1899㎡",
+      "floor": "7층",
+      "date": "12.24",
+      "price": "1억 3,500만",
+      "pricen": 13500,
+      "high": true,
+      "up": "▲200만"
+    },
     {
       "name": "광양중마우림필유",
       "dong": "마동",
@@ -15,31 +37,97 @@
       "pricen": 22700,
       "high": true,
       "up": "▲1,700만"
-    },
-    {
-      "name": "광양송보파인빌5차",
-      "dong": "마동",
-      "area": "84.9476㎡",
-      "floor": "21층",
-      "date": "12.23",
-      "price": "1억 8,500만",
-      "pricen": 18500,
-      "high": true,
-      "up": "▲1,500만"
-    },
-    {
-      "name": "수하임1차",
-      "dong": "중동",
-      "area": "59.5627㎡",
-      "floor": "16층",
-      "date": "12.23",
-      "price": "1억 4,000만",
-      "pricen": 14000,
-      "high": true,
-      "up": "▲500만"
     }
   ],
   "trades": [
+    {
+      "name": "성호2차(206~215동)",
+      "dong": "중동",
+      "area": "59.79㎡",
+      "floor": "20층",
+      "date": "12.28",
+      "price": "7,500만",
+      "pricen": 7500,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "성호2차(206~215동)",
+      "dong": "중동",
+      "area": "59.79㎡",
+      "floor": "19층",
+      "date": "12.28",
+      "price": "5,000만",
+      "pricen": 5000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "가야",
+      "dong": "광영동",
+      "area": "49.965㎡",
+      "floor": "6층",
+      "date": "12.28",
+      "price": "2,050만",
+      "pricen": 2050,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "흥한에르가",
+      "dong": "광양읍 덕례리",
+      "area": "71.857㎡",
+      "floor": "14층",
+      "date": "12.27",
+      "price": "1억 7,800만",
+      "pricen": 17800,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "대림",
+      "dong": "광양읍 덕례리",
+      "area": "60㎡",
+      "floor": "11층",
+      "date": "12.27",
+      "price": "7,600만",
+      "pricen": 7600,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양센트럴자이",
+      "dong": "성황동",
+      "area": "84.9986㎡",
+      "floor": "13층",
+      "date": "12.26",
+      "price": "3억 7,700만",
+      "pricen": 37700,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "덕례오성",
+      "dong": "광양읍 덕례리",
+      "area": "57.12㎡",
+      "floor": "3층",
+      "date": "12.26",
+      "price": "4,700만",
+      "pricen": 4700,
+      "high": true,
+      "up": "▲100만"
+    },
+    {
+      "name": "광양송보파인빌7차",
+      "dong": "광양읍 용강리",
+      "area": "74.1899㎡",
+      "floor": "7층",
+      "date": "12.24",
+      "price": "1억 3,500만",
+      "pricen": 13500,
+      "high": true,
+      "up": "▲200만"
+    },
     {
       "name": "광양푸르지오더퍼스트",
       "dong": "성황동",
@@ -279,6 +367,17 @@
       "date": "12.18",
       "price": "7,200만",
       "pricen": 7200,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "무등파크",
+      "dong": "중동",
+      "area": "59.97㎡",
+      "floor": "9층",
+      "date": "12.18",
+      "price": "5,500만",
+      "pricen": 5500,
       "high": false,
       "up": ""
     },
@@ -1150,17 +1249,6 @@
       "pricen": 2000,
       "high": false,
       "up": ""
-    },
-    {
-      "name": "남해오네뜨",
-      "dong": "광양읍 용강리",
-      "area": "84.922㎡",
-      "floor": "15층",
-      "date": "11.29",
-      "price": "1억 6,000만",
-      "pricen": 16000,
-      "high": false,
-      "up": ""
     }
   ],
   "news": [
@@ -1172,8 +1260,8 @@
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-28T06:29+09:00",
+  "newsUpdatedAt": "2026-12-29T06:36+09:00",
   "tradeStatus": "ok",
-  "lastAttemptAt": "2026-12-28T06:29+09:00",
-  "updatedAt": "2026-12-28T06:29+09:00"
+  "lastAttemptAt": "2026-12-29T06:36+09:00",
+  "updatedAt": "2026-12-29T06:36+09:00"
 }
