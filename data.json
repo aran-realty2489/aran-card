@@ -1260,8 +1260,8 @@
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-29T06:36+09:00",
-  "tradeStatus": "ok",
-  "lastAttemptAt": "2026-12-29T06:36+09:00",
+  "newsUpdatedAt": "2026-12-30T06:37+09:00",
+  "tradeStatus": "error",
+  "lastAttemptAt": "2026-12-30T06:37+09:00",
   "updatedAt": "2026-12-29T06:36+09:00"
 }
