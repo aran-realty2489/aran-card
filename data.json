@@ -1,10 +1,21 @@
 {
-  "date": "12월 31일",
-  "updated": "08:23",
-  "count30": 24,
-  "count7": 15,
-  "total30": 113,
+  "date": "1월 1일",
+  "updated": "06:33",
+  "count30": 25,
+  "count7": 18,
+  "total30": 112,
   "highs": [
+    {
+      "name": "광양송보파인빌7차",
+      "dong": "광양읍 용강리",
+      "area": "84.9548㎡",
+      "floor": "18층",
+      "date": "12.30",
+      "price": "1억 6,350만",
+      "pricen": 16350,
+      "high": true,
+      "up": "▲1,850만"
+    },
     {
       "name": "부영",
       "dong": "광양읍 인서리",
@@ -26,20 +37,42 @@
       "pricen": 4700,
       "high": true,
       "up": "▲100만"
-    },
-    {
-      "name": "광양센트럴자이",
-      "dong": "성황동",
-      "area": "84.9871㎡",
-      "floor": "11층",
-      "date": "12.24",
-      "price": "3억 9,450만",
-      "pricen": 39450,
-      "high": true,
-      "up": "▲150만"
     }
   ],
   "trades": [
+    {
+      "name": "광양중마2차진아리채",
+      "dong": "중동",
+      "area": "84.9932㎡",
+      "floor": "3층",
+      "date": "12.31",
+      "price": "2억 1,000만",
+      "pricen": 21000,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양송보파인빌7차",
+      "dong": "광양읍 용강리",
+      "area": "84.9875㎡",
+      "floor": "5층",
+      "date": "12.31",
+      "price": "1억 6,800만",
+      "pricen": 16800,
+      "high": false,
+      "up": ""
+    },
+    {
+      "name": "광양송보파인빌7차",
+      "dong": "광양읍 용강리",
+      "area": "84.9548㎡",
+      "floor": "18층",
+      "date": "12.30",
+      "price": "1억 6,350만",
+      "pricen": 16350,
+      "high": true,
+      "up": "▲1,850만"
+    },
     {
       "name": "무등파크",
       "dong": "중동",
@@ -1238,63 +1271,19 @@
       "pricen": 1050,
       "high": false,
       "up": ""
-    },
-    {
-      "name": "광양송보파인빌6차",
-      "dong": "마동",
-      "area": "84.9766㎡",
-      "floor": "18층",
-      "date": "12.02",
-      "price": "1억 7,000만",
-      "pricen": 17000,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "남해오네뜨",
-      "dong": "광양읍 용강리",
-      "area": "84.867㎡",
-      "floor": "12층",
-      "date": "12.02",
-      "price": "1억 6,000만",
-      "pricen": 16000,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "성호2차(206~215동)",
-      "dong": "중동",
-      "area": "59.79㎡",
-      "floor": "17층",
-      "date": "12.02",
-      "price": "5,700만",
-      "pricen": 5700,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "성호1차",
-      "dong": "중동",
-      "area": "59.94㎡",
-      "floor": "13층",
-      "date": "12.02",
-      "price": "4,900만",
-      "pricen": 4900,
-      "high": false,
-      "up": ""
     }
   ],
   "news": [
     {
-      "title": "광양시, 투자유치 종합평가 '대상'…1조6646억 투자협약",
-      "source": "뉴스1",
-      "ago": "2026.12.17",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNY01kWTFuZXhEb25YRWN3NkhqYmhkWklOUGxacGxfUk9LZjdEV3VYUUs1cGRDcTVqdmpDNnlJR2R5Tng5X080X2dhWXd5REVfUklvdXZnTmM0di1wRTE4?oc=5"
+      "title": "광양시 아파트 경비반장 공석현 씨, 버려진 가방 속 2000만 원 주인 찾아 줘 - 보도자료 | 기사",
+      "source": "더팩트",
+      "ago": "2026.12.31",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhaDJ0dWZBdV83OEZpem00MHBoNVdlQjJfel9OczNRNW5qX3pENmpWMnh3R3NQbHZnNHM3QVROd3JCT0FobC1Gb1FLTFFEYko3dDNqWGUtdFZyWHFQZ2gw?oc=5"
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2026-12-31T08:23+09:00",
+  "newsUpdatedAt": "2027-01-01T06:33+09:00",
   "tradeStatus": "ok",
-  "lastAttemptAt": "2026-12-31T08:23+09:00",
-  "updatedAt": "2026-12-31T08:23+09:00"
+  "lastAttemptAt": "2027-01-01T06:33+09:00",
+  "updatedAt": "2027-01-01T06:33+09:00"
 }
