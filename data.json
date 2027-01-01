@@ -1,9 +1,9 @@
 {
-  "date": "1월 1일",
-  "updated": "06:33",
-  "count30": 25,
-  "count7": 18,
-  "total30": 112,
+  "date": "1월 2일",
+  "updated": "06:31",
+  "count30": 22,
+  "count7": 15,
+  "total30": 104,
   "highs": [
     {
       "name": "광양송보파인빌7차",
@@ -1183,94 +1183,6 @@
       "pricen": 11000,
       "high": false,
       "up": ""
-    },
-    {
-      "name": "광양센트럴자이",
-      "dong": "성황동",
-      "area": "84.9957㎡",
-      "floor": "2층",
-      "date": "12.03",
-      "price": "3억 7,300만",
-      "pricen": 37300,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "광양푸르지오더퍼스트",
-      "dong": "성황동",
-      "area": "74.9572㎡",
-      "floor": "4층",
-      "date": "12.03",
-      "price": "3억 300만",
-      "pricen": 30300,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "태완노블리안",
-      "dong": "중동",
-      "area": "84.9283㎡",
-      "floor": "24층",
-      "date": "12.03",
-      "price": "1억 4,500만",
-      "pricen": 14500,
-      "high": true,
-      "up": "▲1,000만"
-    },
-    {
-      "name": "매화마을주공",
-      "dong": "광양읍 구산리",
-      "area": "51.74㎡",
-      "floor": "9층",
-      "date": "12.03",
-      "price": "1억 1,550만",
-      "pricen": 11550,
-      "high": true,
-      "up": "▲150만"
-    },
-    {
-      "name": "우림장미빌라",
-      "dong": "광양읍 칠성리",
-      "area": "58.12㎡",
-      "floor": "1층",
-      "date": "12.03",
-      "price": "5,500만",
-      "pricen": 5500,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "성호1차",
-      "dong": "중동",
-      "area": "59.94㎡",
-      "floor": "7층",
-      "date": "12.03",
-      "price": "5,400만",
-      "pricen": 5400,
-      "high": false,
-      "up": ""
-    },
-    {
-      "name": "중마시영",
-      "dong": "중동",
-      "area": "49.98㎡",
-      "floor": "15층",
-      "date": "12.03",
-      "price": "4,000만",
-      "pricen": 4000,
-      "high": true,
-      "up": "▲900만"
-    },
-    {
-      "name": "로데오맨션",
-      "dong": "광영동",
-      "area": "49.53㎡",
-      "floor": "4층",
-      "date": "12.03",
-      "price": "1,050만",
-      "pricen": 1050,
-      "high": false,
-      "up": ""
     }
   ],
   "news": [
@@ -1282,8 +1194,8 @@
     }
   ],
   "newsStatus": "ok",
-  "newsUpdatedAt": "2027-01-01T06:33+09:00",
+  "newsUpdatedAt": "2027-01-02T06:31+09:00",
   "tradeStatus": "ok",
-  "lastAttemptAt": "2027-01-01T06:33+09:00",
-  "updatedAt": "2027-01-01T06:33+09:00"
+  "lastAttemptAt": "2027-01-02T06:31+09:00",
+  "updatedAt": "2027-01-02T06:31+09:00"
 }
